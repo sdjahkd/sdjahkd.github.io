@@ -1,0 +1,1097 @@
+[
+  {
+    "id": "brand-placeholder",
+    "slug": "brand-placeholder",
+    "title": "品牌与营销视觉 · 作品待上传",
+    "category": "brand",
+    "subcategory": "品牌全案",
+    "description": "作品正在整理，期待与你分享创作背后的故事。",
+    "cover": "",
+    "gallery": [],
+    "video": "",
+    "tags": [
+      "待补充"
+    ],
+    "year": null,
+    "duration": null,
+    "featured": true,
+    "placeholder": true,
+    "detail": {}
+  },
+  {
+    "id": "ecommerce-placeholder",
+    "slug": "ecommerce-placeholder",
+    "title": "电商与产品视觉 · 作品待上传",
+    "category": "ecommerce",
+    "subcategory": "电商主图",
+    "description": "作品正在整理，期待与你分享创作背后的故事。",
+    "cover": "",
+    "gallery": [],
+    "video": "",
+    "tags": [
+      "待补充"
+    ],
+    "year": null,
+    "duration": null,
+    "featured": true,
+    "placeholder": true,
+    "detail": {}
+  },
+  {
+    "id": "concept-placeholder",
+    "slug": "concept-placeholder",
+    "title": "IP与概念设计 · 作品待上传",
+    "category": "concept",
+    "subcategory": "IP形象设计",
+    "description": "作品正在整理，期待与你分享创作背后的故事。",
+    "cover": "",
+    "gallery": [],
+    "video": "",
+    "tags": [
+      "待补充"
+    ],
+    "year": null,
+    "duration": null,
+    "featured": true,
+    "placeholder": true,
+    "detail": {}
+  },
+  {
+    "id": "qingxu-main",
+    "slug": "qingxu-main",
+    "title": "青序 QINGXU · 电商主图",
+    "category": "ecommerce",
+    "subcategory": "电商主图",
+    "description": "以产品瓶身为视觉中心，结合花叶、水感与浅绿色调，展示青序植萃修护精华液。",
+    "cover": "images/qingxu/main.png",
+    "gallery": [
+      {
+        "src": "images/qingxu/main.png",
+        "alt": "青序 电商主图"
+      }
+    ],
+    "video": "",
+    "tags": [
+      "青序 QINGXU",
+      "护肤品视觉",
+      "电商主图"
+    ],
+    "year": null,
+    "duration": null,
+    "featured": true,
+    "placeholder": false,
+    "detail": {
+      "concept": "以植萃绿、白色花朵和水感元素建立统一的产品视觉语言。"
+    }
+  },
+  {
+    "id": "qingxu-details",
+    "slug": "qingxu-details",
+    "title": "青序 QINGXU · 详情页",
+    "category": "ecommerce",
+    "subcategory": "详情页",
+    "description": "三张详情页围绕产品展示、植萃视觉与日常养护展开，以连续的绿色视觉语言组织页面信息。",
+    "cover": "images/qingxu/detail-01.png",
+    "gallery": [
+      {
+        "src": "images/qingxu/detail-01.png",
+        "alt": "青序 详情页 · 1"
+      },
+      {
+        "src": "images/qingxu/detail-02.png",
+        "alt": "青序 详情页 · 2"
+      },
+      {
+        "src": "images/qingxu/detail-03.png",
+        "alt": "青序 详情页 · 3"
+      }
+    ],
+    "video": "",
+    "tags": [
+      "青序 QINGXU",
+      "护肤品视觉",
+      "详情页"
+    ],
+    "year": null,
+    "duration": null,
+    "featured": true,
+    "placeholder": false,
+    "detail": {
+      "concept": "以植萃绿、白色花朵和水感元素建立统一的产品视觉语言。"
+    }
+  },
+  {
+    "id": "qingxu-banner",
+    "slug": "qingxu-banner",
+    "title": "青序 QINGXU · Banner",
+    "category": "ecommerce",
+    "subcategory": "Banner",
+    "description": "横幅以左右分区承载产品信息与瓶身主视觉，结合自然光线与花叶元素。",
+    "cover": "images/qingxu/banner.png",
+    "gallery": [
+      {
+        "src": "images/qingxu/banner.png",
+        "alt": "青序 Banner"
+      }
+    ],
+    "video": "",
+    "tags": [
+      "青序 QINGXU",
+      "护肤品视觉",
+      "Banner"
+    ],
+    "year": null,
+    "duration": null,
+    "featured": true,
+    "placeholder": false,
+    "detail": {
+      "concept": "以植萃绿、白色花朵和水感元素建立统一的产品视觉语言。"
+    }
+  },
+  {
+    "id": "qingxu-h5",
+    "slug": "qingxu-h5",
+    "title": "青序 QINGXU · H5视觉",
+    "category": "ecommerce",
+    "subcategory": "H5视觉",
+    "description": "H5视觉方案依次呈现新品首发、植萃修护与礼遇转化三个页面；此处展示视觉稿。",
+    "cover": "images/qingxu/h5.png",
+    "gallery": [
+      {
+        "src": "images/qingxu/h5.png",
+        "alt": "青序 H5视觉"
+      }
+    ],
+    "video": "",
+    "tags": [
+      "青序 QINGXU",
+      "护肤品视觉",
+      "H5视觉"
+    ],
+    "year": null,
+    "duration": null,
+    "featured": true,
+    "placeholder": false,
+    "detail": {
+      "concept": "以植萃绿、白色花朵和水感元素建立统一的产品视觉语言。"
+    }
+  },
+  {
+    "id": "qingxu-poster",
+    "slug": "qingxu-poster",
+    "title": "青序 QINGXU · 产品海报",
+    "category": "ecommerce",
+    "subcategory": "产品海报",
+    "description": "以悬浮瓶身、水流与植物元素构建产品海报，延续青序系列的自然绿色调。",
+    "cover": "images/qingxu/poster.png",
+    "gallery": [
+      {
+        "src": "images/qingxu/poster.png",
+        "alt": "青序 产品海报"
+      }
+    ],
+    "video": "",
+    "tags": [
+      "青序 QINGXU",
+      "护肤品视觉",
+      "产品海报"
+    ],
+    "year": null,
+    "duration": null,
+    "featured": true,
+    "placeholder": false,
+    "detail": {
+      "concept": "以植萃绿、白色花朵和水感元素建立统一的产品视觉语言。"
+    }
+  },
+  {
+    "id": "pet-gravity-complete",
+    "slug": "pet-gravity-complete",
+    "title": "宠有引力 PET GRAVITY · 品牌全案",
+    "category": "brand",
+    "subcategory": "品牌全案",
+    "description": "从品牌定位出发，以猫狗形象与引力轨道建立视觉识别，延伸至IP角色、用品、包装与宣传视觉。",
+    "cover": "images/pet-gravity/20.png",
+    "gallery": [
+      {
+        "src": "images/pet-gravity/20.png",
+        "alt": "宠有引力 · 项目介绍与品牌定位"
+      },
+      {
+        "src": "images/pet-gravity/21.png",
+        "alt": "宠有引力 · Logo创意构思"
+      },
+      {
+        "src": "images/pet-gravity/22.png",
+        "alt": "宠有引力 · 安全空间与最小尺寸"
+      },
+      {
+        "src": "images/pet-gravity/23.png",
+        "alt": "宠有引力 · 品牌标准色"
+      },
+      {
+        "src": "images/pet-gravity/24.png",
+        "alt": "宠有引力 · IP创意概念"
+      },
+      {
+        "src": "images/pet-gravity/25.png",
+        "alt": "宠有引力 · IP标准造型与三视图"
+      },
+      {
+        "src": "images/pet-gravity/26.png",
+        "alt": "宠有引力 · IP主题造型与场景延展"
+      },
+      {
+        "src": "images/pet-gravity/27.png",
+        "alt": "宠有引力 · 宠物日常用品设计"
+      },
+      {
+        "src": "images/pet-gravity/28.png",
+        "alt": "宠有引力 · 宠物玩具用品设计"
+      },
+      {
+        "src": "images/pet-gravity/29.png",
+        "alt": "宠有引力 · 品牌宣传视觉设计"
+      }
+    ],
+    "video": "",
+    "tags": [
+      "宠物生活方式",
+      "品牌视觉识别",
+      "品牌全案"
+    ],
+    "year": null,
+    "duration": null,
+    "featured": true,
+    "placeholder": false,
+    "detail": {
+      "background": "宠有引力定位为综合宠物生活方式品牌，围绕品质、设计感与情感价值展开视觉表达。",
+      "concept": "以“引力”为核心，将猫狗形态、环绕轨道与星球元素融合；通过深绿色、活力橙与奶油白建立温暖、友好的视觉系统。"
+    }
+  },
+  {
+    "id": "pet-gravity-identity",
+    "slug": "pet-gravity-identity",
+    "title": "宠有引力 PET GRAVITY · LOGO/VI",
+    "category": "brand",
+    "subcategory": "LOGO/VI",
+    "description": "围绕猫狗、引力轨道与星球元素展开标志创意，展示安全空间、最小尺寸和品牌色彩规范。",
+    "cover": "images/pet-gravity/21.png",
+    "gallery": [
+      {
+        "src": "images/pet-gravity/21.png",
+        "alt": "宠有引力 · Logo创意构思"
+      },
+      {
+        "src": "images/pet-gravity/22.png",
+        "alt": "宠有引力 · 安全空间与最小尺寸"
+      },
+      {
+        "src": "images/pet-gravity/23.png",
+        "alt": "宠有引力 · 品牌标准色"
+      }
+    ],
+    "video": "",
+    "tags": [
+      "宠物生活方式",
+      "品牌视觉识别",
+      "LOGO/VI"
+    ],
+    "year": null,
+    "duration": null,
+    "featured": false,
+    "placeholder": false,
+    "detail": {
+      "background": "宠有引力定位为综合宠物生活方式品牌，围绕品质、设计感与情感价值展开视觉表达。",
+      "concept": "以“引力”为核心，将猫狗形态、环绕轨道与星球元素融合；通过深绿色、活力橙与奶油白建立温暖、友好的视觉系统。"
+    }
+  },
+  {
+    "id": "pet-gravity-ip",
+    "slug": "pet-gravity-ip",
+    "title": "宠有引力 PET GRAVITY · 品牌IP",
+    "category": "brand",
+    "subcategory": "品牌IP",
+    "description": "以引力星球的宠物探索者为设定，展示橘星 ORI 与团团 TUTU 的创意概念、标准三视图及主题场景延展。",
+    "cover": "images/pet-gravity/24.png",
+    "gallery": [
+      {
+        "src": "images/pet-gravity/24.png",
+        "alt": "宠有引力 · IP创意概念"
+      },
+      {
+        "src": "images/pet-gravity/25.png",
+        "alt": "宠有引力 · IP标准造型与三视图"
+      },
+      {
+        "src": "images/pet-gravity/26.png",
+        "alt": "宠有引力 · IP主题造型与场景延展"
+      }
+    ],
+    "video": "",
+    "tags": [
+      "宠物生活方式",
+      "品牌视觉识别",
+      "品牌IP"
+    ],
+    "year": null,
+    "duration": null,
+    "featured": false,
+    "placeholder": false,
+    "detail": {
+      "background": "宠有引力定位为综合宠物生活方式品牌，围绕品质、设计感与情感价值展开视觉表达。",
+      "concept": "以“引力”为核心，将猫狗形态、环绕轨道与星球元素融合；通过深绿色、活力橙与奶油白建立温暖、友好的视觉系统。"
+    }
+  },
+  {
+    "id": "pet-gravity-applications",
+    "slug": "pet-gravity-applications",
+    "title": "宠有引力 PET GRAVITY · 产品与包装应用",
+    "category": "brand",
+    "subcategory": "产品与包装应用",
+    "description": "展示品牌视觉在宠物食具、出行背包、牵引用品、宠物窝与玩具上的应用，以及配套包装方案。",
+    "cover": "images/pet-gravity/27.png",
+    "gallery": [
+      {
+        "src": "images/pet-gravity/27.png",
+        "alt": "宠有引力 · 宠物日常用品设计"
+      },
+      {
+        "src": "images/pet-gravity/28.png",
+        "alt": "宠有引力 · 宠物玩具用品设计"
+      }
+    ],
+    "video": "",
+    "tags": [
+      "宠物生活方式",
+      "品牌视觉识别",
+      "产品与包装应用"
+    ],
+    "year": null,
+    "duration": null,
+    "featured": false,
+    "placeholder": false,
+    "detail": {
+      "background": "宠有引力定位为综合宠物生活方式品牌，围绕品质、设计感与情感价值展开视觉表达。",
+      "concept": "以“引力”为核心，将猫狗形态、环绕轨道与星球元素融合；通过深绿色、活力橙与奶油白建立温暖、友好的视觉系统。"
+    }
+  },
+  {
+    "id": "pet-gravity-promotion",
+    "slug": "pet-gravity-promotion",
+    "title": "宠有引力 PET GRAVITY · 品牌宣传视觉",
+    "category": "brand",
+    "subcategory": "品牌宣传视觉",
+    "description": "通过猫狗生活场景、品牌标语与IP形象，展示品牌主视觉、户外宣传及数字展示应用。",
+    "cover": "images/pet-gravity/29.png",
+    "gallery": [
+      {
+        "src": "images/pet-gravity/29.png",
+        "alt": "宠有引力 · 品牌宣传视觉设计"
+      }
+    ],
+    "video": "",
+    "tags": [
+      "宠物生活方式",
+      "品牌视觉识别",
+      "品牌宣传视觉"
+    ],
+    "year": null,
+    "duration": null,
+    "featured": false,
+    "placeholder": false,
+    "detail": {
+      "background": "宠有引力定位为综合宠物生活方式品牌，围绕品质、设计感与情感价值展开视觉表达。",
+      "concept": "以“引力”为核心，将猫狗形态、环绕轨道与星球元素融合；通过深绿色、活力橙与奶油白建立温暖、友好的视觉系统。"
+    }
+  },
+  {
+    "id": "angry-goose",
+    "slug": "angry-goose",
+    "title": "怒鹅 · IP形象设计",
+    "category": "concept",
+    "subcategory": "IP形象设计",
+    "description": "以奶油白、活力橙与酷感黑构成角色配色，结合渔夫帽、咖啡杯和高帮鞋，展示三视图及日常表情动作。",
+    "cover": "images/character-ips/angry-goose.png",
+    "gallery": [
+      {
+        "src": "images/character-ips/angry-goose.png",
+        "alt": "怒鹅 · 角色设计、三视图与动作展示"
+      }
+    ],
+    "video": "",
+    "tags": [
+      "IP形象设计",
+      "角色三视图",
+      "表情与动作"
+    ],
+    "year": null,
+    "duration": null,
+    "featured": true,
+    "placeholder": false,
+    "detail": {
+      "concept": "以奶油白、活力橙与酷感黑构成角色配色，结合渔夫帽、咖啡杯和高帮鞋，展示三视图及日常表情动作。"
+    }
+  },
+  {
+    "id": "crimson-sakura",
+    "slug": "crimson-sakura",
+    "title": "赤樱 · IP形象设计",
+    "category": "concept",
+    "subcategory": "IP形象设计",
+    "description": "以赤红鬼面、樱花服饰与行旅背包塑造角色，展示细节解析、配色方案、三视图及动作姿态。",
+    "cover": "images/character-ips/crimson-sakura.png",
+    "gallery": [
+      {
+        "src": "images/character-ips/crimson-sakura.png",
+        "alt": "赤樱 · 角色设计、三视图与动作展示"
+      }
+    ],
+    "video": "",
+    "tags": [
+      "IP形象设计",
+      "角色三视图",
+      "表情与动作"
+    ],
+    "year": null,
+    "duration": null,
+    "featured": true,
+    "placeholder": false,
+    "detail": {
+      "concept": "以赤红鬼面、樱花服饰与行旅背包塑造角色，展示细节解析、配色方案、三视图及动作姿态。"
+    }
+  },
+  {
+    "id": "shark-isle",
+    "slug": "shark-isle",
+    "title": "鲨屿 · IP形象设计",
+    "category": "concept",
+    "subcategory": "IP形象设计",
+    "description": "以冰蓝鲨鱼帽衫、卷发和尾鳍背包构建潮趣角色，展示三视图、细节解析与动作设计。",
+    "cover": "images/character-ips/shark-isle.png",
+    "gallery": [
+      {
+        "src": "images/character-ips/shark-isle.png",
+        "alt": "鲨屿 · 角色设计、三视图与动作展示"
+      }
+    ],
+    "video": "",
+    "tags": [
+      "IP形象设计",
+      "角色三视图",
+      "表情与动作"
+    ],
+    "year": null,
+    "duration": null,
+    "featured": true,
+    "placeholder": false,
+    "detail": {
+      "concept": "以冰蓝鲨鱼帽衫、卷发和尾鳍背包构建潮趣角色，展示三视图、细节解析与动作设计。"
+    }
+  },
+  {
+    "id": "poster-ripe-season",
+    "slug": "poster-ripe-season",
+    "title": "这一季，刚好熟",
+    "category": "concept",
+    "subcategory": "海报设计",
+    "description": "以苹果特写与红白文字构成画面，将季节主题与果实质感结合。",
+    "cover": "images/posters/poster-01.jpg",
+    "gallery": [
+      {
+        "src": "images/posters/poster-01.jpg",
+        "alt": "这一季，刚好熟"
+      }
+    ],
+    "video": "",
+    "tags": [
+      "海报设计",
+      "单张海报"
+    ],
+    "year": null,
+    "duration": null,
+    "featured": false,
+    "placeholder": false,
+    "detail": {
+      "concept": "以苹果特写与红白文字构成画面，将季节主题与果实质感结合。"
+    }
+  },
+  {
+    "id": "poster-city-walk",
+    "slug": "poster-city-walk",
+    "title": "漫步街途 · 细品都市寻常",
+    "category": "concept",
+    "subcategory": "海报设计",
+    "description": "通过人物剪贴、城市街景、涂鸦与醒目标题表达城市漫步主题。",
+    "cover": "images/posters/poster-02.webp",
+    "gallery": [
+      {
+        "src": "images/posters/poster-02.webp",
+        "alt": "漫步街途 · 细品都市寻常"
+      }
+    ],
+    "video": "",
+    "tags": [
+      "海报设计",
+      "单张海报"
+    ],
+    "year": null,
+    "duration": null,
+    "featured": false,
+    "placeholder": false,
+    "detail": {
+      "concept": "通过人物剪贴、城市街景、涂鸦与醒目标题表达城市漫步主题。"
+    }
+  },
+  {
+    "id": "poster-falling-flying",
+    "slug": "poster-falling-flying",
+    "title": "Between Falling and Flying",
+    "category": "concept",
+    "subcategory": "海报设计",
+    "description": "以鱼眼视角、天空与人物动态构建空间张力，结合大字号英文排版。",
+    "cover": "images/posters/poster-03.jpg",
+    "gallery": [
+      {
+        "src": "images/posters/poster-03.jpg",
+        "alt": "Between Falling and Flying"
+      }
+    ],
+    "video": "",
+    "tags": [
+      "海报设计",
+      "单张海报"
+    ],
+    "year": null,
+    "duration": null,
+    "featured": false,
+    "placeholder": false,
+    "detail": {
+      "concept": "以鱼眼视角、天空与人物动态构建空间张力，结合大字号英文排版。"
+    }
+  },
+  {
+    "id": "poster-iced-coffee",
+    "slug": "poster-iced-coffee",
+    "title": "Iced Coffee · 即刻畅饮",
+    "category": "concept",
+    "subcategory": "海报设计",
+    "description": "以冰块与咖啡的近景质感为中心，使用暖棕与奶油色组织产品信息。",
+    "cover": "images/posters/poster-04.jpg",
+    "gallery": [
+      {
+        "src": "images/posters/poster-04.jpg",
+        "alt": "Iced Coffee · 即刻畅饮"
+      }
+    ],
+    "video": "",
+    "tags": [
+      "海报设计",
+      "单张海报"
+    ],
+    "year": null,
+    "duration": null,
+    "featured": false,
+    "placeholder": false,
+    "detail": {
+      "concept": "以冰块与咖啡的近景质感为中心，使用暖棕与奶油色组织产品信息。"
+    }
+  },
+  {
+    "id": "poster-seeking-fresh",
+    "slug": "poster-seeking-fresh",
+    "title": "城市探鲜行动",
+    "category": "concept",
+    "subcategory": "海报设计",
+    "description": "结合产品、角色形象与城市漫步元素，采用拼贴与贴纸式信息排版。",
+    "cover": "images/posters/poster-05.webp",
+    "gallery": [
+      {
+        "src": "images/posters/poster-05.webp",
+        "alt": "城市探鲜行动"
+      }
+    ],
+    "video": "",
+    "tags": [
+      "海报设计",
+      "单张海报"
+    ],
+    "year": null,
+    "duration": null,
+    "featured": false,
+    "placeholder": false,
+    "detail": {
+      "concept": "结合产品、角色形象与城市漫步元素，采用拼贴与贴纸式信息排版。"
+    }
+  },
+  {
+    "id": "poster-rio-summer",
+    "slug": "poster-rio-summer",
+    "title": "夏日清爽 · 微醺刚刚好",
+    "category": "concept",
+    "subcategory": "海报设计",
+    "description": "以冰蓝色、水花与草莓元素构成清爽的饮品视觉。",
+    "cover": "images/posters/poster-06.webp",
+    "gallery": [
+      {
+        "src": "images/posters/poster-06.webp",
+        "alt": "夏日清爽 · 微醺刚刚好"
+      }
+    ],
+    "video": "",
+    "tags": [
+      "海报设计",
+      "单张海报"
+    ],
+    "year": null,
+    "duration": null,
+    "featured": false,
+    "placeholder": false,
+    "detail": {
+      "concept": "以冰蓝色、水花与草莓元素构成清爽的饮品视觉。"
+    }
+  },
+  {
+    "id": "poster-campus-series",
+    "slug": "poster-campus-series",
+    "title": "重生之我是爽文大学生 · 系列海报",
+    "category": "concept",
+    "subcategory": "海报设计",
+    "description": "三张校园主题系列海报，依次展示找搭子、共享打印与共享出行，以漫画分镜、网点纹理和不同主题色保持统一。",
+    "cover": "images/posters/poster-07.webp",
+    "gallery": [
+      {
+        "src": "images/posters/poster-07.webp",
+        "alt": "重生之我是爽文大学生 · 系列海报 · 1"
+      },
+      {
+        "src": "images/posters/poster-08.webp",
+        "alt": "重生之我是爽文大学生 · 系列海报 · 2"
+      },
+      {
+        "src": "images/posters/poster-09.webp",
+        "alt": "重生之我是爽文大学生 · 系列海报 · 3"
+      }
+    ],
+    "video": "",
+    "tags": [
+      "海报设计",
+      "系列海报"
+    ],
+    "year": null,
+    "duration": null,
+    "featured": false,
+    "placeholder": false,
+    "detail": {
+      "concept": "三张校园主题系列海报，依次展示找搭子、共享打印与共享出行，以漫画分镜、网点纹理和不同主题色保持统一。"
+    }
+  },
+  {
+    "id": "poster-collage-series",
+    "slug": "poster-collage-series",
+    "title": "青春出发 · 拼贴系列海报",
+    "category": "concept",
+    "subcategory": "海报设计",
+    "description": "四张系列海报依次呈现艺术留学申请、作品集指导、旅游搭子与香港出行主题，以人物剪贴、纸张纹理和醒目字块形成共同视觉语言。",
+    "cover": "images/posters/poster-10.webp",
+    "gallery": [
+      {
+        "src": "images/posters/poster-10.webp",
+        "alt": "青春出发 · 拼贴系列海报 · 1"
+      },
+      {
+        "src": "images/posters/poster-11.webp",
+        "alt": "青春出发 · 拼贴系列海报 · 2"
+      },
+      {
+        "src": "images/posters/poster-12.webp",
+        "alt": "青春出发 · 拼贴系列海报 · 3"
+      },
+      {
+        "src": "images/posters/poster-13.webp",
+        "alt": "青春出发 · 拼贴系列海报 · 4"
+      }
+    ],
+    "video": "",
+    "tags": [
+      "海报设计",
+      "系列海报"
+    ],
+    "year": null,
+    "duration": null,
+    "featured": false,
+    "placeholder": false,
+    "detail": {
+      "concept": "四张系列海报依次呈现艺术留学申请、作品集指导、旅游搭子与香港出行主题，以人物剪贴、纸张纹理和醒目字块形成共同视觉语言。"
+    }
+  },
+  {
+    "id": "window-dream",
+    "slug": "window-dream",
+    "title": "窗畔游梦",
+    "category": "concept",
+    "subcategory": "插画设计",
+    "description": "以暖金色室内灯光与窗外冷蓝夜景形成对比，将少女、猫咪、唱片与漂浮金鱼融合，营造日常与幻想交织的温柔氛围。",
+    "cover": "images/illustrations/window-dream.png",
+    "gallery": [
+      {
+        "src": "images/illustrations/window-dream.png",
+        "alt": "窗畔游梦 · 完整插画"
+      }
+    ],
+    "video": "",
+    "tags": [
+      "幻想插画",
+      "氛围光影",
+      "暖冷对比"
+    ],
+    "year": null,
+    "duration": null,
+    "featured": false,
+    "placeholder": false,
+    "detail": {
+      "concept": "以暖金色室内灯光与窗外冷蓝夜景形成对比，将少女、猫咪、唱片与漂浮金鱼融合，营造日常与幻想交织的温柔氛围。"
+    }
+  },
+  {
+    "id": "auspicious-spring",
+    "slug": "auspicious-spring",
+    "title": "瑞兽迎春",
+    "category": "concept",
+    "subcategory": "插画设计",
+    "description": "以朱红、金色与青绿构成国风配色，结合瑞兽、仙鹤、锦鲤、祥云和亭阁山水，呈现喜庆、灵动的东方幻想画面。",
+    "cover": "images/illustrations/auspicious-spring.png",
+    "gallery": [
+      {
+        "src": "images/illustrations/auspicious-spring.png",
+        "alt": "瑞兽迎春 · 完整插画"
+      }
+    ],
+    "video": "",
+    "tags": [
+      "国风插画",
+      "瑞兽主题",
+      "东方幻想"
+    ],
+    "year": null,
+    "duration": null,
+    "featured": false,
+    "placeholder": false,
+    "detail": {
+      "concept": "以朱红、金色与青绿构成国风配色，结合瑞兽、仙鹤、锦鲤、祥云和亭阁山水，呈现喜庆、灵动的东方幻想画面。"
+    }
+  },
+  {
+    "id": "type-nature-zero",
+    "slug": "type-nature-zero",
+    "title": "自然归零",
+    "category": "concept",
+    "subcategory": "字体设计",
+    "description": "以白色几何化字形配合深绿植物背景，通过竖向编排与笔画重构，呈现简洁、安静的自然气息。",
+    "cover": "images/typography/nature-zero.jpg",
+    "gallery": [
+      {
+        "src": "images/typography/nature-zero.jpg",
+        "alt": "自然归零 · 字体设计完整展示"
+      }
+    ],
+    "video": "",
+    "tags": [
+      "字体设计",
+      "创意字形"
+    ],
+    "year": null,
+    "duration": null,
+    "featured": false,
+    "placeholder": false,
+    "detail": {
+      "concept": "以白色几何化字形配合深绿植物背景，通过竖向编排与笔画重构，呈现简洁、安静的自然气息。"
+    }
+  },
+  {
+    "id": "type-rain-imagination",
+    "slug": "type-rain-imagination",
+    "title": "想像の雨",
+    "category": "concept",
+    "subcategory": "字体设计",
+    "description": "以黑色字形与青绿色流线穿插组合，将水滴、曲线与文字连接，突出雨意与轻盈的节奏。",
+    "cover": "images/typography/rain-imagination.jpg",
+    "gallery": [
+      {
+        "src": "images/typography/rain-imagination.jpg",
+        "alt": "想像の雨 · 字体设计完整展示"
+      }
+    ],
+    "video": "",
+    "tags": [
+      "字体设计",
+      "创意字形"
+    ],
+    "year": null,
+    "duration": null,
+    "featured": false,
+    "placeholder": false,
+    "detail": {
+      "concept": "以黑色字形与青绿色流线穿插组合，将水滴、曲线与文字连接，突出雨意与轻盈的节奏。"
+    }
+  },
+  {
+    "id": "type-passion-forward",
+    "slug": "type-passion-forward",
+    "title": "永热爱 · 敢向前",
+    "category": "concept",
+    "subcategory": "字体设计",
+    "description": "采用倾斜粗体、锐角切割和紧凑构图，以紫色与荧光绿形成对比，强化向前的动势与热情。",
+    "cover": "images/typography/passion-forward.jpg",
+    "gallery": [
+      {
+        "src": "images/typography/passion-forward.jpg",
+        "alt": "永热爱 · 敢向前 · 字体设计完整展示"
+      }
+    ],
+    "video": "",
+    "tags": [
+      "字体设计",
+      "创意字形"
+    ],
+    "year": null,
+    "duration": null,
+    "featured": false,
+    "placeholder": false,
+    "detail": {
+      "concept": "采用倾斜粗体、锐角切割和紧凑构图，以紫色与荧光绿形成对比，强化向前的动势与热情。"
+    }
+  },
+  {
+    "id": "type-oriental-tavern",
+    "slug": "type-oriental-tavern",
+    "title": "东方酒场",
+    "category": "concept",
+    "subcategory": "字体设计",
+    "description": "以厚重的黑色笔触和不规则轮廓塑造字形，结合留白与朱红印章，呈现鲜明的手写气质。",
+    "cover": "images/typography/oriental-tavern.jpg",
+    "gallery": [
+      {
+        "src": "images/typography/oriental-tavern.jpg",
+        "alt": "东方酒场 · 字体设计完整展示"
+      }
+    ],
+    "video": "",
+    "tags": [
+      "字体设计",
+      "创意字形"
+    ],
+    "year": null,
+    "duration": null,
+    "featured": false,
+    "placeholder": false,
+    "detail": {
+      "concept": "以厚重的黑色笔触和不规则轮廓塑造字形，结合留白与朱红印章，呈现鲜明的手写气质。"
+    }
+  },
+  {
+    "id": "type-whale-fall",
+    "slug": "type-whale-fall",
+    "title": "鲸落",
+    "category": "concept",
+    "subcategory": "字体设计",
+    "description": "在黑底白字的竖向构图中融合弧线与尖角，通过笔画变形和疏密对比，营造沉静而有力量的表达。",
+    "cover": "images/typography/whale-fall.jpg",
+    "gallery": [
+      {
+        "src": "images/typography/whale-fall.jpg",
+        "alt": "鲸落 · 字体设计完整展示"
+      }
+    ],
+    "video": "",
+    "tags": [
+      "字体设计",
+      "创意字形"
+    ],
+    "year": null,
+    "duration": null,
+    "featured": false,
+    "placeholder": false,
+    "detail": {
+      "concept": "在黑底白字的竖向构图中融合弧线与尖角，通过笔画变形和疏密对比，营造沉静而有力量的表达。"
+    }
+  },
+  {
+    "id": "type-old-chen",
+    "slug": "type-old-chen",
+    "title": "老陳記",
+    "category": "concept",
+    "subcategory": "字体设计",
+    "description": "以粗犷的黑色笔触与自然飞白构成字形，保留手写肌理，呈现朴实、醒目的招牌感。",
+    "cover": "images/typography/old-chen.jpg",
+    "gallery": [
+      {
+        "src": "images/typography/old-chen.jpg",
+        "alt": "老陳記 · 字体设计完整展示"
+      }
+    ],
+    "video": "",
+    "tags": [
+      "字体设计",
+      "创意字形"
+    ],
+    "year": null,
+    "duration": null,
+    "featured": false,
+    "placeholder": false,
+    "detail": {
+      "concept": "以粗犷的黑色笔触与自然飞白构成字形，保留手写肌理，呈现朴实、醒目的招牌感。"
+    }
+  },
+  {
+    "id": "type-daybreak",
+    "slug": "type-daybreak",
+    "title": "破晓",
+    "category": "concept",
+    "subcategory": "字体设计",
+    "description": "以锋利的笔势、颗粒肌理与多色叠影塑造字形，在黑色背景上强调突破感与视觉张力。",
+    "cover": "images/typography/daybreak.jpg",
+    "gallery": [
+      {
+        "src": "images/typography/daybreak.jpg",
+        "alt": "破晓 · 字体设计完整展示"
+      }
+    ],
+    "video": "",
+    "tags": [
+      "字体设计",
+      "创意字形"
+    ],
+    "year": null,
+    "duration": null,
+    "featured": false,
+    "placeholder": false,
+    "detail": {
+      "concept": "以锋利的笔势、颗粒肌理与多色叠影塑造字形，在黑色背景上强调突破感与视觉张力。"
+    }
+  },
+  {
+    "id": "ui-real-companions",
+    "slug": "ui-real-companions",
+    "title": "真实搭子 · 活动社交界面",
+    "category": "concept",
+    "subcategory": "UI界面设计",
+    "description": "采用青绿色与浅色卡片组织热门活动、群聊和活动列表，通过模块化布局与醒目的发布入口建立信息层级。",
+    "cover": "images/ui/real-companions.png",
+    "gallery": [
+      {
+        "src": "images/ui/real-companions.png",
+        "alt": "真实搭子 · 活动社交界面 · 完整界面"
+      }
+    ],
+    "video": "",
+    "tags": [
+      "UI界面设计",
+      "单页界面",
+      "视觉设计稿"
+    ],
+    "year": null,
+    "duration": null,
+    "featured": false,
+    "placeholder": false,
+    "detail": {
+      "concept": "采用青绿色与浅色卡片组织热门活动、群聊和活动列表，通过模块化布局与醒目的发布入口建立信息层级。",
+      "outcome": "本作品展示静态UI视觉设计，图片中的按钮、数据与功能为设计稿内容。"
+    }
+  },
+  {
+    "id": "ui-toy-store",
+    "slug": "ui-toy-store",
+    "title": "潮玩商城 · 推荐界面",
+    "category": "concept",
+    "subcategory": "UI界面设计",
+    "description": "以珊瑚红榜单卡片、潮玩角色与产品大图突出商品展示，结合新品预告和底部导航形成电商页面结构。",
+    "cover": "images/ui/toy-store.png",
+    "gallery": [
+      {
+        "src": "images/ui/toy-store.png",
+        "alt": "潮玩商城 · 推荐界面 · 完整界面"
+      }
+    ],
+    "video": "",
+    "tags": [
+      "UI界面设计",
+      "单页界面",
+      "视觉设计稿"
+    ],
+    "year": null,
+    "duration": null,
+    "featured": false,
+    "placeholder": false,
+    "detail": {
+      "concept": "以珊瑚红榜单卡片、潮玩角色与产品大图突出商品展示，结合新品预告和底部导航形成电商页面结构。",
+      "outcome": "本作品展示静态UI视觉设计，图片中的按钮、数据与功能为设计稿内容。"
+    }
+  },
+  {
+    "id": "ui-mood-planet",
+    "slug": "ui-mood-planet",
+    "title": "小憩星球 · 冥想界面",
+    "category": "concept",
+    "subcategory": "UI界面设计",
+    "description": "以浅蓝渐变、立体星球角色与柔和卡片营造轻松氛围，分层呈现冥想入口、减压工具和每日清单。",
+    "cover": "images/ui/mood-planet.png",
+    "gallery": [
+      {
+        "src": "images/ui/mood-planet.png",
+        "alt": "小憩星球 · 冥想界面 · 完整界面"
+      }
+    ],
+    "video": "",
+    "tags": [
+      "UI界面设计",
+      "单页界面",
+      "视觉设计稿"
+    ],
+    "year": null,
+    "duration": null,
+    "featured": false,
+    "placeholder": false,
+    "detail": {
+      "concept": "以浅蓝渐变、立体星球角色与柔和卡片营造轻松氛围，分层呈现冥想入口、减压工具和每日清单。",
+      "outcome": "本作品展示静态UI视觉设计，图片中的按钮、数据与功能为设计稿内容。"
+    }
+  },
+  {
+    "id": "ui-milo",
+    "slug": "ui-milo",
+    "title": "milo · 社交应用界面系列",
+    "category": "concept",
+    "subcategory": "UI界面设计",
+    "description": "一套包含欢迎页、发现页与附近地图的社交应用视觉方案，以冰蓝色、圆角卡片和人物影像统一视觉语言。",
+    "cover": "images/ui/milo-welcome.png",
+    "gallery": [
+      {
+        "src": "images/ui/milo-welcome.png",
+        "alt": "milo · 社交应用界面系列 · 欢迎页"
+      },
+      {
+        "src": "images/ui/milo-discover.png",
+        "alt": "milo · 社交应用界面系列 · 发现页"
+      },
+      {
+        "src": "images/ui/milo-nearby.png",
+        "alt": "milo · 社交应用界面系列 · 附近地图"
+      }
+    ],
+    "video": "",
+    "tags": [
+      "UI界面设计",
+      "系列界面",
+      "视觉设计稿"
+    ],
+    "year": null,
+    "duration": null,
+    "featured": false,
+    "placeholder": false,
+    "detail": {
+      "concept": "一套包含欢迎页、发现页与附近地图的社交应用视觉方案，以冰蓝色、圆角卡片和人物影像统一视觉语言。",
+      "outcome": "欢迎页以品牌与人物影像建立第一印象；发现页突出用户卡片与兴趣标签；附近地图以位置标记和用户摘要展示信息。以上为静态界面设计展示。"
+    }
+  }
+]

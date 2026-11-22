@@ -1,0 +1,110 @@
+{
+  "brand": "Meadowfolio",
+  "title": "刘凯凯 · AIGC综合内容创作者",
+  "theme": "让灵感生长",
+  "themeEn": "Make room for wonder.",
+  "assets": {
+    "hero": "https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/3ca5d10d-ea2f-4907-876f-33bde169469e.jpg",
+    "film": "https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/d2cb5bef-f92b-4e91-ae93-8dc6555e56ac.mp4",
+    "atmosphere": [
+      "https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/cd2d844f-ae3f-4fa9-8067-b077530b6e71.webp",
+      "https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/48f5b97e-c27c-4afd-9427-eb35aebd1751.webp",
+      "https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/cde5384e-ce4d-423f-925a-451b779066e0.webp"
+    ]
+  },
+  "slices": [
+    {
+      "title": "种下一片日常",
+      "description": "品牌与营销视觉 / 风格参考",
+      "category": "brand",
+      "cover": "https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/cd2d844f-ae3f-4fa9-8067-b077530b6e71.webp"
+    },
+    {
+      "title": "向海风走去",
+      "description": "电商与产品视觉 / 风格参考",
+      "category": "ecommerce",
+      "cover": "https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/48f5b97e-c27c-4afd-9427-eb35aebd1751.webp"
+    },
+    {
+      "title": "把想象交给风",
+      "description": "IP与概念设计 / 风格参考",
+      "category": "concept",
+      "cover": "https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/cde5384e-ce4d-423f-925a-451b779066e0.webp"
+    }
+  ],
+  "previews": [
+    {
+      "id": "layout-design",
+      "slug": "layout-design",
+      "title": "静态设计 · 布局预览",
+      "category": "brand",
+      "subcategory": "品牌全案",
+      "description": "仅展示页面结构，图片为本站既有氛围参考，不代表个人项目。",
+      "cover": "https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/cd2d844f-ae3f-4fa9-8067-b077530b6e71.webp",
+      "gallery": [
+        {
+          "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/cd2d844f-ae3f-4fa9-8067-b077530b6e71.webp",
+          "alt": "布局参考图片 1 · 非个人项目"
+        },
+        {
+          "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/48f5b97e-c27c-4afd-9427-eb35aebd1751.webp",
+          "alt": "布局参考图片 2 · 非个人项目"
+        },
+        {
+          "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/cde5384e-ce4d-423f-925a-451b779066e0.webp",
+          "alt": "布局参考图片 3 · 非个人项目"
+        }
+      ],
+      "video": "",
+      "tags": [
+        "布局预览",
+        "非个人项目"
+      ],
+      "preview": true,
+      "placeholder": false,
+      "detail": {
+        "background": "这里展示项目背景：项目面向谁，以及需要解决什么问题。",
+        "goals": "这里展示设计目标与信息层级。",
+        "concept": "这里展示创意方向与视觉语言。",
+        "process": "这里展示调研、草稿与关键设计决策。",
+        "outcome": "这里展示最终设计与延展，实际内容随项目资料替换。"
+      }
+    },
+    {
+      "id": "layout-video",
+      "slug": "layout-video",
+      "title": "动态影像 · 布局预览",
+      "category": "series",
+      "subcategory": "国内AI短剧",
+      "description": "仅展示放映室模板；短片为网站氛围素材，不是个人成片。",
+      "cover": "https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/3ca5d10d-ea2f-4907-876f-33bde169469e.jpg",
+      "gallery": [
+        {
+          "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/48f5b97e-c27c-4afd-9427-eb35aebd1751.webp",
+          "alt": "场景展示位置 · 参考素材"
+        }
+      ],
+      "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/d2cb5bef-f92b-4e91-ae93-8dc6555e56ac.mp4",
+      "tags": [
+        "布局预览",
+        "非个人项目"
+      ],
+      "preview": true,
+      "placeholder": false,
+      "detail": {
+        "role": "这里注明本人职责、合作分工与制作范围。",
+        "planning": "这里展示主题、受众与叙事方向。",
+        "storyboard": [
+          {
+            "text": "分镜展示位置。当前配图仅用于验证布局。",
+            "image": "https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/cde5384e-ce4d-423f-925a-451b779066e0.webp"
+          }
+        ],
+        "characters": "人物资产展示区域，后续放入角色设定与一致性对比。",
+        "scenes": "场景资产展示区域，后续补充场景设计与镜头关系。",
+        "challenges": "这里展示制作问题、尝试过程与解决方案。",
+        "postproduction": "这里展示剪辑、调色、合成及声音制作。"
+      }
+    }
+  ]
+}

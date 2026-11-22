@@ -1,0 +1,127 @@
+[
+  {
+    "id": "brand",
+    "title": "品牌与营销视觉",
+    "en": "BRAND & CAMPAIGN",
+    "type": "design",
+    "subcategories": [
+      "品牌全案",
+      "LOGO/VI",
+      "品牌IP",
+      "产品与包装应用",
+      "品牌宣传视觉"
+    ],
+    "description": "品牌定位、标志规范、IP塑造与视觉延展",
+    "ability": "品牌理解、创意策划、视觉系统设计",
+    "cover": "images/pet-gravity/24.png",
+    "coverLabel": "宠有引力 / 品牌视觉",
+    "coverPosition": "68% center"
+  },
+  {
+    "id": "ecommerce",
+    "title": "电商与产品视觉",
+    "en": "PRODUCT & COMMERCE",
+    "type": "design",
+    "subcategories": [
+      "电商主图",
+      "详情页",
+      "产品海报",
+      "Banner",
+      "H5视觉"
+    ],
+    "description": "商业视觉、产品表现、营销设计",
+    "ability": "商业视觉、产品表现、营销设计",
+    "cover": "images/qingxu/banner.png",
+    "coverLabel": "青序 / 产品视觉",
+    "coverPosition": "70% center"
+  },
+  {
+    "id": "concept",
+    "title": "IP与概念设计",
+    "en": "IP & CONCEPT ART",
+    "type": "design",
+    "subcategories": [
+      "IP形象设计",
+      "海报设计",
+      "插画设计",
+      "字体设计",
+      "UI界面设计"
+    ],
+    "description": "原创能力、角色设计、风格控制、一致性",
+    "ability": "原创能力、角色设计、风格控制、一致性",
+    "cover": "images/illustrations/window-dream.png",
+    "coverLabel": "想象力的不同形状",
+    "coverPosition": "center"
+  },
+  {
+    "id": "ads",
+    "title": "商业广告",
+    "en": "COMMERCIAL FILMS",
+    "type": "video",
+    "subcategories": [
+      "品牌TVC",
+      "短片",
+      "种草视频",
+      "信息流广告"
+    ],
+    "description": "创意表达、卖点提炼、商业转化",
+    "ability": "创意表达、卖点提炼、商业转化",
+    "cover": "images/tvc/yinpai-dryer.jpg",
+    "coverSecondary": "images/tvc/tea-film.jpg",
+    "coverLabel": "产品与故事，在此相遇",
+    "coverPosition": "center"
+  },
+  {
+    "id": "series",
+    "title": "剧情影视",
+    "en": "NARRATIVE FILMS",
+    "type": "video",
+    "subcategories": [
+      "国内AI短剧",
+      "海外AI短剧",
+      "环大陆AI短剧"
+    ],
+    "description": "剧本创作、导演思维、叙事、镜头语言",
+    "ability": "剧本创作、导演思维、叙事、镜头语言",
+    "cover": "images/domestic/friend-01.jpg",
+    "coverSecondary": "images/overseas/almost-01.jpg",
+    "coverLabel": "人物 · 冲突 · 未完的故事",
+    "coverPosition": "center 25%"
+  },
+  {
+    "id": "music",
+    "title": "音乐影像",
+    "en": "MUSIC & EXPERIMENT",
+    "type": "video",
+    "subcategories": [
+      "AI MV",
+      "概念MV",
+      "音乐视觉短片",
+      "艺术实验影像"
+    ],
+    "description": "音画结合、节奏控制、风格化表达",
+    "ability": "音画结合、节奏控制、风格化表达",
+    "cover": "",
+    "coverLabel": "RHYTHM / EMOTION / EXPERIMENT",
+    "themeCover": true
+  },
+  {
+    "id": "games",
+    "title": "游戏CG与动画",
+    "en": "CG & ANIMATION",
+    "type": "video",
+    "subcategories": [
+      "游戏宣传CG",
+      "战斗演示",
+      "角色动画",
+      "动画短片",
+      "MG动画"
+    ],
+    "description": "动态表现、动作控制、角色及场景一致性",
+    "ability": "动态表现、动作控制、角色及场景一致性",
+    "cover": "images/game-ads/duck/asset-03.webp",
+    "coverLabel": "角色 · 动作 · 世界观",
+    "themeCover": true,
+    "coverPosition": "center 28%"
+  }
+]
