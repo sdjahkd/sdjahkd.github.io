@@ -412,10 +412,10 @@
     "category": "concept",
     "subcategory": "IP形象设计",
     "description": "以奶油白、活力橙与酷感黑构成角色配色，结合渔夫帽、咖啡杯和高帮鞋，展示三视图及日常表情动作。",
-    "cover": "images/character-ips/angry-goose.png",
+    "cover": "images/character-ips/angry-goose.webp",
     "gallery": [
       {
-        "src": "images/character-ips/angry-goose.png",
+        "src": "images/character-ips/angry-goose.webp",
         "alt": "怒鹅 · 角色设计、三视图与动作展示"
       }
     ],
@@ -440,10 +440,10 @@
     "category": "concept",
     "subcategory": "IP形象设计",
     "description": "以赤红鬼面、樱花服饰与行旅背包塑造角色，展示细节解析、配色方案、三视图及动作姿态。",
-    "cover": "images/character-ips/crimson-sakura.png",
+    "cover": "images/character-ips/crimson-sakura.webp",
     "gallery": [
       {
-        "src": "images/character-ips/crimson-sakura.png",
+        "src": "images/character-ips/crimson-sakura.webp",
         "alt": "赤樱 · 角色设计、三视图与动作展示"
       }
     ],
@@ -468,10 +468,10 @@
     "category": "concept",
     "subcategory": "IP形象设计",
     "description": "以冰蓝鲨鱼帽衫、卷发和尾鳍背包构建潮趣角色，展示三视图、细节解析与动作设计。",
-    "cover": "images/character-ips/shark-isle.png",
+    "cover": "images/character-ips/shark-isle.webp",
     "gallery": [
       {
-        "src": "images/character-ips/shark-isle.png",
+        "src": "images/character-ips/shark-isle.webp",
         "alt": "鲨屿 · 角色设计、三视图与动作展示"
       }
     ],
