@@ -63,10 +63,10 @@
     "category": "ecommerce",
     "subcategory": "电商主图",
     "description": "以产品瓶身为视觉中心，结合花叶、水感与浅绿色调，展示青序植萃修护精华液。",
-    "cover": "images/qingxu/main.png",
+    "cover": "images/qingxu/main.webp",
     "gallery": [
       {
-        "src": "images/qingxu/main.png",
+        "src": "images/qingxu/main.webp",
         "alt": "青序 电商主图"
       }
     ],
@@ -91,18 +91,18 @@
     "category": "ecommerce",
     "subcategory": "详情页",
     "description": "三张详情页围绕产品展示、植萃视觉与日常养护展开，以连续的绿色视觉语言组织页面信息。",
-    "cover": "images/qingxu/detail-01.png",
+    "cover": "images/qingxu/detail-01.webp",
     "gallery": [
       {
-        "src": "images/qingxu/detail-01.png",
+        "src": "images/qingxu/detail-01.webp",
         "alt": "青序 详情页 · 1"
       },
       {
-        "src": "images/qingxu/detail-02.png",
+        "src": "images/qingxu/detail-02.webp",
         "alt": "青序 详情页 · 2"
       },
       {
-        "src": "images/qingxu/detail-03.png",
+        "src": "images/qingxu/detail-03.webp",
         "alt": "青序 详情页 · 3"
       }
     ],
@@ -127,10 +127,10 @@
     "category": "ecommerce",
     "subcategory": "Banner",
     "description": "横幅以左右分区承载产品信息与瓶身主视觉，结合自然光线与花叶元素。",
-    "cover": "images/qingxu/banner.png",
+    "cover": "images/qingxu/banner.webp",
     "gallery": [
       {
-        "src": "images/qingxu/banner.png",
+        "src": "images/qingxu/banner.webp",
         "alt": "青序 Banner"
       }
     ],
@@ -155,10 +155,10 @@
     "category": "ecommerce",
     "subcategory": "H5视觉",
     "description": "H5视觉方案依次呈现新品首发、植萃修护与礼遇转化三个页面；此处展示视觉稿。",
-    "cover": "images/qingxu/h5.png",
+    "cover": "images/qingxu/h5.webp",
     "gallery": [
       {
-        "src": "images/qingxu/h5.png",
+        "src": "images/qingxu/h5.webp",
         "alt": "青序 H5视觉"
       }
     ],
@@ -183,10 +183,10 @@
     "category": "ecommerce",
     "subcategory": "产品海报",
     "description": "以悬浮瓶身、水流与植物元素构建产品海报，延续青序系列的自然绿色调。",
-    "cover": "images/qingxu/poster.png",
+    "cover": "images/qingxu/poster.webp",
     "gallery": [
       {
-        "src": "images/qingxu/poster.png",
+        "src": "images/qingxu/poster.webp",
         "alt": "青序 产品海报"
       }
     ],
