@@ -59,85 +59,131 @@
   {
     "id": "qingxu-main",
     "slug": "qingxu-main",
-    "title": "青序 QINGXU · 电商主图",
+    "title": "VEZE 卸妆油 · 电商主图系列",
     "category": "ecommerce",
     "subcategory": "电商主图",
-    "description": "以产品瓶身为视觉中心，结合花叶、水感与浅绿色调，展示青序植萃修护精华液。",
-    "cover": "images/qingxu/main.webp",
+    "description": "以琥珀色瓶身与暖棕色调建立统一的产品视觉，分别通过木质植萃场景、手托瓶身与多瓶悬浮构图，呈现卸妆油的质地、使用氛围与产品细节。",
+    "cover": "images/veze/main-01.webp",
     "gallery": [
       {
-        "src": "images/qingxu/main.webp",
-        "alt": "青序 电商主图"
+        "src": "images/veze/main-01.webp",
+        "alt": "卸妆油主图 · 木质植萃场景"
+      },
+      {
+        "src": "images/veze/main-02.webp",
+        "alt": "卸妆油主图 · 手托瓶身与芳疗氛围"
+      },
+      {
+        "src": "images/veze/main-03.webp",
+        "alt": "卸妆油主图 · 多瓶悬浮与流动质地"
       }
     ],
     "video": "",
     "tags": [
-      "青序 QINGXU",
-      "护肤品视觉",
-      "电商主图"
+      "VEZE",
+      "卸妆油",
+      "电商主图",
+      "产品视觉"
     ],
     "year": null,
     "duration": null,
     "featured": true,
     "placeholder": false,
     "detail": {
-      "concept": "以植萃绿、白色花朵和水感元素建立统一的产品视觉语言。"
+      "concept": "以暖棕渐变、琥珀色玻璃与简洁排版形成系列感。三张画面分别突出自然材质、日常使用情境与流动质地，结合大标题和图标组织产品信息。"
     }
   },
   {
     "id": "qingxu-details",
     "slug": "qingxu-details",
-    "title": "青序 QINGXU · 详情页",
+    "title": "VEZE 卸妆油 · 电商详情页",
     "category": "ecommerce",
     "subcategory": "详情页",
-    "description": "三张详情页围绕产品展示、植萃视觉与日常养护展开，以连续的绿色视觉语言组织页面信息。",
-    "cover": "images/qingxu/detail-01.webp",
+    "description": "以暖棕与琥珀色构建卸妆油详情页系列，通过产品形象、黑茶原料、成分解析、质地展示和使用步骤，组织完整的产品信息浏览路径。12张页面以统一字体、圆角边框与图文层级延续主图的视觉风格。",
+    "cover": "images/veze/detail-01.webp",
     "gallery": [
       {
-        "src": "images/qingxu/detail-01.webp",
-        "alt": "青序 详情页 · 1"
+        "src": "images/veze/detail-01.webp",
+        "alt": "VEZE 卸妆油详情页 · 产品形象与自然主题"
       },
       {
-        "src": "images/qingxu/detail-02.webp",
-        "alt": "青序 详情页 · 2"
+        "src": "images/veze/detail-02.webp",
+        "alt": "VEZE 卸妆油详情页 · 卸妆需求与痛点"
       },
       {
-        "src": "images/qingxu/detail-03.webp",
-        "alt": "青序 详情页 · 3"
+        "src": "images/veze/detail-03.webp",
+        "alt": "VEZE 卸妆油详情页 · 黑茶产地视觉"
+      },
+      {
+        "src": "images/veze/detail-04.webp",
+        "alt": "VEZE 卸妆油详情页 · 原料与提炼过程"
+      },
+      {
+        "src": "images/veze/detail-05.webp",
+        "alt": "VEZE 卸妆油详情页 · 植萃成分展示"
+      },
+      {
+        "src": "images/veze/detail-06.webp",
+        "alt": "VEZE 卸妆油详情页 · 植物油质地与配方信息"
+      },
+      {
+        "src": "images/veze/detail-07.webp",
+        "alt": "VEZE 卸妆油详情页 · 清透水质地"
+      },
+      {
+        "src": "images/veze/detail-08.webp",
+        "alt": "VEZE 卸妆油详情页 · 溶妆过程展示"
+      },
+      {
+        "src": "images/veze/detail-09.webp",
+        "alt": "VEZE 卸妆油详情页 · 乳化质地展示"
+      },
+      {
+        "src": "images/veze/detail-10.webp",
+        "alt": "VEZE 卸妆油详情页 · 配方信息与肤感展示"
+      },
+      {
+        "src": "images/veze/detail-11.webp",
+        "alt": "VEZE 卸妆油详情页 · 四步使用方式"
+      },
+      {
+        "src": "images/veze/detail-12.webp",
+        "alt": "VEZE 卸妆油详情页 · 产品信息与成分版式"
       }
     ],
     "video": "",
     "tags": [
-      "青序 QINGXU",
-      "护肤品视觉",
-      "详情页"
+      "VEZE",
+      "卸妆油",
+      "详情页设计",
+      "产品视觉"
     ],
     "year": null,
     "duration": null,
     "featured": true,
     "placeholder": false,
     "detail": {
-      "concept": "以植萃绿、白色花朵和水感元素建立统一的产品视觉语言。"
+      "concept": "围绕产品认知、原料故事、质地表现与使用引导展开连续叙事。采用暖棕渐变、琥珀色瓶身、肌肤特写和线性图标，结合分步说明与信息卡片建立清晰的阅读节奏。"
     }
   },
   {
     "id": "qingxu-banner",
     "slug": "qingxu-banner",
-    "title": "青序 QINGXU · Banner",
+    "title": "VEZE 卸妆油 · Banner",
     "category": "ecommerce",
     "subcategory": "Banner",
-    "description": "横幅以左右分区承载产品信息与瓶身主视觉，结合自然光线与花叶元素。",
-    "cover": "images/qingxu/banner.webp",
+    "description": "采用左侧文案、右侧产品的横幅构图，以暖棕渐变、柔软织物、茶叶与油流延续卸妆油系列视觉，清晰呈现产品主题、信息标签与行动入口。",
+    "cover": "images/veze/banner.webp",
     "gallery": [
       {
-        "src": "images/qingxu/banner.webp",
-        "alt": "青序 Banner"
+        "src": "images/veze/banner.webp",
+        "alt": "VEZE 卸妆油 · Banner"
       }
     ],
     "video": "",
     "tags": [
-      "青序 QINGXU",
-      "护肤品视觉",
+      "VEZE",
+      "卸妆油",
       "Banner"
     ],
     "year": null,
@@ -145,27 +191,27 @@
     "featured": true,
     "placeholder": false,
     "detail": {
-      "concept": "以植萃绿、白色花朵和水感元素建立统一的产品视觉语言。"
+      "concept": "通过左右分区平衡信息与产品表现，以琥珀色高光聚焦瓶身，适配电商横幅展示。"
     }
   },
   {
     "id": "qingxu-h5",
     "slug": "qingxu-h5",
-    "title": "青序 QINGXU · H5视觉",
+    "title": "VEZE 卸妆油 · H5视觉",
     "category": "ecommerce",
     "subcategory": "H5视觉",
-    "description": "H5视觉方案依次呈现新品首发、植萃修护与礼遇转化三个页面；此处展示视觉稿。",
-    "cover": "images/qingxu/h5.webp",
+    "description": "以三屏移动端视觉稿串联产品展示、植萃成分与四步使用方式。统一暖棕配色、圆角卡片和线性图标，形成从产品认知到选购引导的浏览路径。",
+    "cover": "images/veze/h5.webp",
     "gallery": [
       {
-        "src": "images/qingxu/h5.webp",
-        "alt": "青序 H5视觉"
+        "src": "images/veze/h5.webp",
+        "alt": "VEZE 卸妆油 · H5视觉"
       }
     ],
     "video": "",
     "tags": [
-      "青序 QINGXU",
-      "护肤品视觉",
+      "VEZE",
+      "卸妆油",
       "H5视觉"
     ],
     "year": null,
@@ -173,27 +219,27 @@
     "featured": true,
     "placeholder": false,
     "detail": {
-      "concept": "以植萃绿、白色花朵和水感元素建立统一的产品视觉语言。"
+      "concept": "三屏依次安排主视觉、成分解析与使用引导，以统一导航和按钮样式形成系列感；此处展示H5视觉设计稿。"
     }
   },
   {
     "id": "qingxu-poster",
     "slug": "qingxu-poster",
-    "title": "青序 QINGXU · 产品海报",
+    "title": "VEZE 卸妆油 · 产品海报",
     "category": "ecommerce",
     "subcategory": "产品海报",
-    "description": "以悬浮瓶身、水流与植物元素构建产品海报，延续青序系列的自然绿色调。",
-    "cover": "images/qingxu/poster.webp",
+    "description": "以琥珀色瓶身为中心，结合木质肌理、茶叶与流动油滴构建产品海报。暖棕光影与底部线性图标共同呈现卸妆油的质地与使用流程。",
+    "cover": "images/veze/poster.webp",
     "gallery": [
       {
-        "src": "images/qingxu/poster.webp",
-        "alt": "青序 产品海报"
+        "src": "images/veze/poster.webp",
+        "alt": "VEZE 卸妆油 · 产品海报"
       }
     ],
     "video": "",
     "tags": [
-      "青序 QINGXU",
-      "护肤品视觉",
+      "VEZE",
+      "卸妆油",
       "产品海报"
     ],
     "year": null,
@@ -201,208 +247,7 @@
     "featured": true,
     "placeholder": false,
     "detail": {
-      "concept": "以植萃绿、白色花朵和水感元素建立统一的产品视觉语言。"
-    }
-  },
-  {
-    "id": "pet-gravity-complete",
-    "slug": "pet-gravity-complete",
-    "title": "宠有引力 PET GRAVITY · 品牌全案",
-    "category": "brand",
-    "subcategory": "品牌全案",
-    "description": "从品牌定位出发，以猫狗形象与引力轨道建立视觉识别，延伸至IP角色、用品、包装与宣传视觉。",
-    "cover": "images/pet-gravity/20.png",
-    "gallery": [
-      {
-        "src": "images/pet-gravity/20.png",
-        "alt": "宠有引力 · 项目介绍与品牌定位"
-      },
-      {
-        "src": "images/pet-gravity/21.png",
-        "alt": "宠有引力 · Logo创意构思"
-      },
-      {
-        "src": "images/pet-gravity/22.png",
-        "alt": "宠有引力 · 安全空间与最小尺寸"
-      },
-      {
-        "src": "images/pet-gravity/23.png",
-        "alt": "宠有引力 · 品牌标准色"
-      },
-      {
-        "src": "images/pet-gravity/24.png",
-        "alt": "宠有引力 · IP创意概念"
-      },
-      {
-        "src": "images/pet-gravity/25.png",
-        "alt": "宠有引力 · IP标准造型与三视图"
-      },
-      {
-        "src": "images/pet-gravity/26.png",
-        "alt": "宠有引力 · IP主题造型与场景延展"
-      },
-      {
-        "src": "images/pet-gravity/27.png",
-        "alt": "宠有引力 · 宠物日常用品设计"
-      },
-      {
-        "src": "images/pet-gravity/28.png",
-        "alt": "宠有引力 · 宠物玩具用品设计"
-      },
-      {
-        "src": "images/pet-gravity/29.png",
-        "alt": "宠有引力 · 品牌宣传视觉设计"
-      }
-    ],
-    "video": "",
-    "tags": [
-      "宠物生活方式",
-      "品牌视觉识别",
-      "品牌全案"
-    ],
-    "year": null,
-    "duration": null,
-    "featured": true,
-    "placeholder": false,
-    "detail": {
-      "background": "宠有引力定位为综合宠物生活方式品牌，围绕品质、设计感与情感价值展开视觉表达。",
-      "concept": "以“引力”为核心，将猫狗形态、环绕轨道与星球元素融合；通过深绿色、活力橙与奶油白建立温暖、友好的视觉系统。"
-    }
-  },
-  {
-    "id": "pet-gravity-identity",
-    "slug": "pet-gravity-identity",
-    "title": "宠有引力 PET GRAVITY · LOGO/VI",
-    "category": "brand",
-    "subcategory": "LOGO/VI",
-    "description": "围绕猫狗、引力轨道与星球元素展开标志创意，展示安全空间、最小尺寸和品牌色彩规范。",
-    "cover": "images/pet-gravity/21.png",
-    "gallery": [
-      {
-        "src": "images/pet-gravity/21.png",
-        "alt": "宠有引力 · Logo创意构思"
-      },
-      {
-        "src": "images/pet-gravity/22.png",
-        "alt": "宠有引力 · 安全空间与最小尺寸"
-      },
-      {
-        "src": "images/pet-gravity/23.png",
-        "alt": "宠有引力 · 品牌标准色"
-      }
-    ],
-    "video": "",
-    "tags": [
-      "宠物生活方式",
-      "品牌视觉识别",
-      "LOGO/VI"
-    ],
-    "year": null,
-    "duration": null,
-    "featured": false,
-    "placeholder": false,
-    "detail": {
-      "background": "宠有引力定位为综合宠物生活方式品牌，围绕品质、设计感与情感价值展开视觉表达。",
-      "concept": "以“引力”为核心，将猫狗形态、环绕轨道与星球元素融合；通过深绿色、活力橙与奶油白建立温暖、友好的视觉系统。"
-    }
-  },
-  {
-    "id": "pet-gravity-ip",
-    "slug": "pet-gravity-ip",
-    "title": "宠有引力 PET GRAVITY · 品牌IP",
-    "category": "brand",
-    "subcategory": "品牌IP",
-    "description": "以引力星球的宠物探索者为设定，展示橘星 ORI 与团团 TUTU 的创意概念、标准三视图及主题场景延展。",
-    "cover": "images/pet-gravity/24.png",
-    "gallery": [
-      {
-        "src": "images/pet-gravity/24.png",
-        "alt": "宠有引力 · IP创意概念"
-      },
-      {
-        "src": "images/pet-gravity/25.png",
-        "alt": "宠有引力 · IP标准造型与三视图"
-      },
-      {
-        "src": "images/pet-gravity/26.png",
-        "alt": "宠有引力 · IP主题造型与场景延展"
-      }
-    ],
-    "video": "",
-    "tags": [
-      "宠物生活方式",
-      "品牌视觉识别",
-      "品牌IP"
-    ],
-    "year": null,
-    "duration": null,
-    "featured": false,
-    "placeholder": false,
-    "detail": {
-      "background": "宠有引力定位为综合宠物生活方式品牌，围绕品质、设计感与情感价值展开视觉表达。",
-      "concept": "以“引力”为核心，将猫狗形态、环绕轨道与星球元素融合；通过深绿色、活力橙与奶油白建立温暖、友好的视觉系统。"
-    }
-  },
-  {
-    "id": "pet-gravity-applications",
-    "slug": "pet-gravity-applications",
-    "title": "宠有引力 PET GRAVITY · 产品与包装应用",
-    "category": "brand",
-    "subcategory": "产品与包装应用",
-    "description": "展示品牌视觉在宠物食具、出行背包、牵引用品、宠物窝与玩具上的应用，以及配套包装方案。",
-    "cover": "images/pet-gravity/27.png",
-    "gallery": [
-      {
-        "src": "images/pet-gravity/27.png",
-        "alt": "宠有引力 · 宠物日常用品设计"
-      },
-      {
-        "src": "images/pet-gravity/28.png",
-        "alt": "宠有引力 · 宠物玩具用品设计"
-      }
-    ],
-    "video": "",
-    "tags": [
-      "宠物生活方式",
-      "品牌视觉识别",
-      "产品与包装应用"
-    ],
-    "year": null,
-    "duration": null,
-    "featured": false,
-    "placeholder": false,
-    "detail": {
-      "background": "宠有引力定位为综合宠物生活方式品牌，围绕品质、设计感与情感价值展开视觉表达。",
-      "concept": "以“引力”为核心，将猫狗形态、环绕轨道与星球元素融合；通过深绿色、活力橙与奶油白建立温暖、友好的视觉系统。"
-    }
-  },
-  {
-    "id": "pet-gravity-promotion",
-    "slug": "pet-gravity-promotion",
-    "title": "宠有引力 PET GRAVITY · 品牌宣传视觉",
-    "category": "brand",
-    "subcategory": "品牌宣传视觉",
-    "description": "通过猫狗生活场景、品牌标语与IP形象，展示品牌主视觉、户外宣传及数字展示应用。",
-    "cover": "images/pet-gravity/29.png",
-    "gallery": [
-      {
-        "src": "images/pet-gravity/29.png",
-        "alt": "宠有引力 · 品牌宣传视觉设计"
-      }
-    ],
-    "video": "",
-    "tags": [
-      "宠物生活方式",
-      "品牌视觉识别",
-      "品牌宣传视觉"
-    ],
-    "year": null,
-    "duration": null,
-    "featured": false,
-    "placeholder": false,
-    "detail": {
-      "background": "宠有引力定位为综合宠物生活方式品牌，围绕品质、设计感与情感价值展开视觉表达。",
-      "concept": "以“引力”为核心，将猫狗形态、环绕轨道与星球元素融合；通过深绿色、活力橙与奶油白建立温暖、友好的视觉系统。"
+      "concept": "通过倾斜瓶身、木质支撑和纵向油流建立视觉动势，以大标题和三组图标组织信息。"
     }
   },
   {
@@ -728,57 +573,57 @@
   {
     "id": "window-dream",
     "slug": "window-dream",
-    "title": "窗畔游梦",
+    "title": "海岛奇趣派对",
     "category": "concept",
     "subcategory": "插画设计",
-    "description": "以暖金色室内灯光与窗外冷蓝夜景形成对比，将少女、猫咪、唱片与漂浮金鱼融合，营造日常与幻想交织的温柔氛围。",
-    "cover": "images/illustrations/window-dream.png",
+    "description": "以高饱和蓝色海浪与热带绿植构建夏日海岛场景，结合冲浪、垂钓、水枪和夸张卡通角色，呈现热闹、幽默的群像插画。",
+    "cover": "images/illustrations/island-party.webp",
     "gallery": [
       {
-        "src": "images/illustrations/window-dream.png",
-        "alt": "窗畔游梦 · 完整插画"
+        "src": "images/illustrations/island-party.webp",
+        "alt": "海岛奇趣派对 · 插画设计"
       }
     ],
     "video": "",
     "tags": [
-      "幻想插画",
-      "氛围光影",
-      "暖冷对比"
+      "插画设计",
+      "卡通群像",
+      "色彩表现"
     ],
     "year": null,
     "duration": null,
     "featured": false,
     "placeholder": false,
     "detail": {
-      "concept": "以暖金色室内灯光与窗外冷蓝夜景形成对比，将少女、猫咪、唱片与漂浮金鱼融合，营造日常与幻想交织的温柔氛围。"
+      "concept": "通过中心角色、环绕式浪花和前后景植物形成丰富层次，以粗线条、鲜明色块与夸张表情强化画面的动感和趣味。"
     }
   },
   {
     "id": "auspicious-spring",
     "slug": "auspicious-spring",
-    "title": "瑞兽迎春",
+    "title": "想象力的远航",
     "category": "concept",
     "subcategory": "插画设计",
-    "description": "以朱红、金色与青绿构成国风配色，结合瑞兽、仙鹤、锦鲤、祥云和亭阁山水，呈现喜庆、灵动的东方幻想画面。",
-    "cover": "images/illustrations/auspicious-spring.png",
+    "description": "以书本为起点，将人物、飞鸟、机器人、星球与旅行场景编织成幻想世界。暖金与橙红主色搭配青绿色点缀，让阅读、创作与探索汇入同一幅叙事画面。",
+    "cover": "images/illustrations/imagination-voyage.webp",
     "gallery": [
       {
-        "src": "images/illustrations/auspicious-spring.png",
-        "alt": "瑞兽迎春 · 完整插画"
+        "src": "images/illustrations/imagination-voyage.webp",
+        "alt": "想象力的远航 · 插画设计"
       }
     ],
     "video": "",
     "tags": [
-      "国风插画",
-      "瑞兽主题",
-      "东方幻想"
+      "插画设计",
+      "幻想叙事",
+      "色彩表现"
     ],
     "year": null,
     "duration": null,
     "featured": false,
     "placeholder": false,
     "detail": {
-      "concept": "以朱红、金色与青绿构成国风配色，结合瑞兽、仙鹤、锦鲤、祥云和亭阁山水，呈现喜庆、灵动的东方幻想画面。"
+      "concept": "以流动云浪与线条连接多组叙事元素，结合疏密对比和冷暖色彩组织画面，呈现传统装饰语言与科技想象交织的视觉体验。"
     }
   },
   {
@@ -1092,6 +937,206 @@
     "detail": {
       "concept": "一套包含欢迎页、发现页与附近地图的社交应用视觉方案，以冰蓝色、圆角卡片和人物影像统一视觉语言。",
       "outcome": "欢迎页以品牌与人物影像建立第一印象；发现页突出用户卡片与兴趣标签；附近地图以位置标记和用户摘要展示信息。以上为静态界面设计展示。"
+    }
+  },
+  {
+    "id": "cincin-complete",
+    "slug": "cincin-complete",
+    "title": "CinCin · 品牌全案",
+    "category": "brand",
+    "subcategory": "品牌全案",
+    "description": "围绕“原来生活很新鲜”的餐饮品牌主题，以手写字标、持玫瑰的狐狸形象和绿色视觉串联品牌理念、主题插画、宣传海报与日常应用，呈现自在而精致的品牌体验。",
+    "cover": "images/cincin/logo.webp",
+    "gallery": [
+      {
+        "src": "images/cincin/concept.webp",
+        "alt": "CinCin · 标志创意与品牌理念"
+      },
+      {
+        "src": "images/cincin/logo.webp",
+        "alt": "CinCin · 品牌标志"
+      },
+      {
+        "src": "images/cincin/color.webp",
+        "alt": "CinCin · 品牌绿色与视觉情绪"
+      },
+      {
+        "src": "images/cincin/illustration-music.webp",
+        "alt": "CinCin · 音乐与相聚主题插画"
+      },
+      {
+        "src": "images/cincin/illustration-reading.webp",
+        "alt": "CinCin · 阅读与陪伴主题插画"
+      },
+      {
+        "src": "images/cincin/posters.webp",
+        "alt": "CinCin · 品牌宣传与活动海报"
+      },
+      {
+        "src": "images/cincin/stationery.webp",
+        "alt": "CinCin · 信封与信纸应用"
+      },
+      {
+        "src": "images/cincin/cards-coasters.webp",
+        "alt": "CinCin · 名片与木质杯垫"
+      },
+      {
+        "src": "images/cincin/tableware.webp",
+        "alt": "CinCin · 餐具与咖啡杯场景"
+      },
+      {
+        "src": "images/cincin/dining.webp",
+        "alt": "CinCin · 餐饮场景与纸杯垫"
+      }
+    ],
+    "video": "",
+    "tags": [
+      "CinCin",
+      "餐饮品牌",
+      "品牌全案"
+    ],
+    "year": null,
+    "duration": null,
+    "featured": true,
+    "placeholder": false,
+    "detail": {
+      "concept": "围绕“原来生活很新鲜”的餐饮品牌主题，以手写字标、持玫瑰的狐狸形象和绿色视觉串联品牌理念、主题插画、宣传海报与日常应用，呈现自在而精致的品牌体验。"
+    }
+  },
+  {
+    "id": "cincin-identity",
+    "slug": "cincin-identity",
+    "title": "CinCin · 标志与色彩",
+    "category": "brand",
+    "subcategory": "标志与色彩",
+    "description": "以持玫瑰的狐狸形象结合自由手写字标，表达绅士气质与浪漫生活态度；通过绿色主题建立新鲜、活力与自然的视觉联想。",
+    "cover": "images/cincin/concept.webp",
+    "gallery": [
+      {
+        "src": "images/cincin/concept.webp",
+        "alt": "CinCin · 标志创意与品牌理念"
+      },
+      {
+        "src": "images/cincin/logo.webp",
+        "alt": "CinCin · 品牌标志"
+      },
+      {
+        "src": "images/cincin/color.webp",
+        "alt": "CinCin · 品牌绿色与视觉情绪"
+      }
+    ],
+    "video": "",
+    "tags": [
+      "CinCin",
+      "餐饮品牌",
+      "标志与色彩"
+    ],
+    "year": null,
+    "duration": null,
+    "featured": true,
+    "placeholder": false,
+    "detail": {
+      "concept": "以持玫瑰的狐狸形象结合自由手写字标，表达绅士气质与浪漫生活态度；通过绿色主题建立新鲜、活力与自然的视觉联想。"
+    }
+  },
+  {
+    "id": "cincin-illustrations",
+    "slug": "cincin-illustrations",
+    "title": "CinCin · 品牌插画",
+    "category": "brand",
+    "subcategory": "品牌插画",
+    "description": "围绕音乐相聚、阅读交流等生活场景，延展狐狸与动物伙伴的叙事插画，以简洁色块和轻松姿态传递陪伴、浪漫与生活新鲜感。",
+    "cover": "images/cincin/illustration-music.webp",
+    "gallery": [
+      {
+        "src": "images/cincin/illustration-music.webp",
+        "alt": "CinCin · 音乐与相聚主题插画"
+      },
+      {
+        "src": "images/cincin/illustration-reading.webp",
+        "alt": "CinCin · 阅读与陪伴主题插画"
+      }
+    ],
+    "video": "",
+    "tags": [
+      "CinCin",
+      "餐饮品牌",
+      "品牌插画"
+    ],
+    "year": null,
+    "duration": null,
+    "featured": true,
+    "placeholder": false,
+    "detail": {
+      "concept": "围绕音乐相聚、阅读交流等生活场景，延展狐狸与动物伙伴的叙事插画，以简洁色块和轻松姿态传递陪伴、浪漫与生活新鲜感。"
+    }
+  },
+  {
+    "id": "cincin-promotion",
+    "slug": "cincin-promotion",
+    "title": "CinCin · 品牌宣传海报",
+    "category": "brand",
+    "subcategory": "品牌宣传海报",
+    "description": "将狐狸形象、品牌绿色与醒目字体融入门店宣传和相聚活动海报，通过不同信息层级兼顾品牌识别与活动传播。",
+    "cover": "images/cincin/posters.webp",
+    "gallery": [
+      {
+        "src": "images/cincin/posters.webp",
+        "alt": "CinCin · 品牌宣传与活动海报"
+      }
+    ],
+    "video": "",
+    "tags": [
+      "CinCin",
+      "餐饮品牌",
+      "品牌宣传海报"
+    ],
+    "year": null,
+    "duration": null,
+    "featured": true,
+    "placeholder": false,
+    "detail": {
+      "concept": "将狐狸形象、品牌绿色与醒目字体融入门店宣传和相聚活动海报，通过不同信息层级兼顾品牌识别与活动传播。"
+    }
+  },
+  {
+    "id": "cincin-applications",
+    "slug": "cincin-applications",
+    "title": "CinCin · 品牌应用",
+    "category": "brand",
+    "subcategory": "品牌应用",
+    "description": "将品牌标志、手写字标与主题图形延展至信纸信封、名片、杯垫及餐饮场景，借助纸张、木质与器物材质呈现统一而有温度的品牌体验。",
+    "cover": "images/cincin/stationery.webp",
+    "gallery": [
+      {
+        "src": "images/cincin/stationery.webp",
+        "alt": "CinCin · 信封与信纸应用"
+      },
+      {
+        "src": "images/cincin/cards-coasters.webp",
+        "alt": "CinCin · 名片与木质杯垫"
+      },
+      {
+        "src": "images/cincin/tableware.webp",
+        "alt": "CinCin · 餐具与咖啡杯场景"
+      },
+      {
+        "src": "images/cincin/dining.webp",
+        "alt": "CinCin · 餐饮场景与纸杯垫"
+      }
+    ],
+    "video": "",
+    "tags": [
+      "CinCin",
+      "餐饮品牌",
+      "品牌应用"
+    ],
+    "year": null,
+    "duration": null,
+    "featured": true,
+    "placeholder": false,
+    "detail": {
+      "concept": "将品牌标志、手写字标与主题图形延展至信纸信封、名片、杯垫及餐饮场景，借助纸张、木质与器物材质呈现统一而有温度的品牌体验。"
     }
   }
 ]

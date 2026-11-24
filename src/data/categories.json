@@ -6,16 +6,16 @@
     "type": "design",
     "subcategories": [
       "品牌全案",
-      "LOGO/VI",
-      "品牌IP",
-      "产品与包装应用",
-      "品牌宣传视觉"
+      "标志与色彩",
+      "品牌插画",
+      "品牌宣传海报",
+      "品牌应用"
     ],
-    "description": "品牌定位、标志规范、IP塑造与视觉延展",
+    "description": "餐饮品牌理念、标志色彩、主题插画与应用延展",
     "ability": "品牌理解、创意策划、视觉系统设计",
-    "cover": "images/pet-gravity/24.png",
-    "coverLabel": "宠有引力 / 品牌视觉",
-    "coverPosition": "68% center"
+    "cover": "images/cincin/logo.webp",
+    "coverLabel": "CinCin / 品牌视觉设计",
+    "coverPosition": "center"
   },
   {
     "id": "ecommerce",
@@ -31,8 +31,8 @@
     ],
     "description": "商业视觉、产品表现、营销设计",
     "ability": "商业视觉、产品表现、营销设计",
-    "cover": "images/qingxu/banner.webp",
-    "coverLabel": "青序 / 产品视觉",
+    "cover": "images/veze/banner.webp",
+    "coverLabel": "VEZE / 卸妆油产品视觉",
     "coverPosition": "70% center"
   },
   {
@@ -49,8 +49,8 @@
     ],
     "description": "原创能力、角色设计、风格控制、一致性",
     "ability": "原创能力、角色设计、风格控制、一致性",
-    "cover": "images/illustrations/window-dream.png",
-    "coverLabel": "想象力的不同形状",
+    "cover": "images/illustrations/imagination-voyage.webp",
+    "coverLabel": "想象力的远航 / 创意视觉",
     "coverPosition": "center"
   },
   {
