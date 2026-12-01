@@ -127,3 +127,49 @@ body[data-view="contact"] .contact-row > .copy-contact {
 .project:hover .cover > img[src="images/video-covers/white-whale.webp"] {
   transform: none;
 }
+
+/* Keep portfolio content usable on tablets and narrow phones. */
+@media (min-width: 541px) and (max-width: 1024px) {
+  .grid, .gallery-chapter .category-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+  }
+}
+@media (max-width: 820px) {
+  .contact-layout > *, .detail-copy, .production, .asset-grid > *,
+  .story-stages > *, .gallery > *, .category-grid > * {
+    min-width: 0;
+  }
+  .category-switcher, .subnav { max-width: 100%; }
+  .detail-copy h2, .page-title, .project h3 { overflow-wrap: anywhere; }
+}
+@media (max-width: 540px) {
+  header {
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 8px 12px;
+    gap: 4px;
+  }
+  header .nav {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 4px 12px;
+    width: 100%;
+  }
+  header .nav a { padding-block: 5px; }
+  .wrap { width: calc(100% - 28px); }
+  .grid, .gallery-chapter .category-grid, .brand-entries {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+  .gallery-chapter .section-head { margin-bottom: 22px; }
+  .page-top .page-title { font-size: clamp(30px, 8vw, 44px); }
+  .episode-buttons, .actions, .tabs { flex-wrap: wrap; }
+  .player { display: block; max-width: 100%; }
+  .contact-layout, body.inner .contact-layout {
+    padding-inline: clamp(14px, 4vw, 22px);
+  }
+  .contact-list, body.inner .contact-list { padding-inline: 12px; }
+  body[data-view="contact"] .contact-row { gap: 8px; }
+  body[data-view="about"] main > .wrap:has(.subnav) { top: 0; position: relative; }
+}
