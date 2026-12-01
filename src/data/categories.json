@@ -13,8 +13,8 @@
     ],
     "description": "餐饮品牌理念、标志色彩、主题插画与应用延展",
     "ability": "品牌理解、创意策划、视觉系统设计",
-    "cover": "images/cincin/logo.webp",
-    "coverLabel": "CinCin / 品牌视觉设计",
+    "cover": "images/brand-full-cases/cincin-complete/16.webp",
+    "coverLabel": "CinCin / 品牌全案",
     "coverPosition": "center"
   },
   {
@@ -36,19 +36,32 @@
     "coverPosition": "70% center"
   },
   {
-    "id": "concept",
-    "title": "IP与概念设计",
-    "en": "IP & CONCEPT ART",
+    "id": "ip",
+    "title": "IP形象设计",
+    "en": "IP CHARACTER DESIGN",
     "type": "design",
     "subcategories": [
-      "IP形象设计",
+      "IP形象设计"
+    ],
+    "description": "角色造型、配色、三视图与动作设定。",
+    "ability": "角色设计与视觉一致性",
+    "cover": "images/character-ips/angry-goose.webp",
+    "coverLabel": "怒鹅 / 角色设定",
+    "coverPosition": "center"
+  },
+  {
+    "id": "concept",
+    "title": "概念设计",
+    "en": "CONCEPT DESIGN",
+    "type": "design",
+    "subcategories": [
       "海报设计",
       "插画设计",
       "字体设计",
       "UI界面设计"
     ],
-    "description": "原创能力、角色设计、风格控制、一致性",
-    "ability": "原创能力、角色设计、风格控制、一致性",
+    "description": "海报、插画、字体与界面的视觉探索。",
+    "ability": "构图、风格探索与视觉表达",
     "cover": "images/illustrations/imagination-voyage.webp",
     "coverLabel": "想象力的远航 / 创意视觉",
     "coverPosition": "center"
@@ -60,15 +73,27 @@
     "type": "video",
     "subcategories": [
       "品牌TVC",
-      "短片",
       "种草视频",
       "信息流广告"
     ],
     "description": "创意表达、卖点提炼、商业转化",
     "ability": "创意表达、卖点提炼、商业转化",
-    "cover": "images/tvc/yinpai-dryer.jpg",
-    "coverSecondary": "images/tvc/tea-film.jpg",
+    "cover": "images/video-covers/tea-film.webp",
     "coverLabel": "产品与故事，在此相遇",
+    "coverPosition": "center 12%"
+  },
+  {
+    "id": "shorts",
+    "title": "短片",
+    "en": "SHORT FILMS",
+    "type": "video",
+    "subcategories": [
+      "短片"
+    ],
+    "description": "独立叙事短片，展示剧本、镜头与制作过程。",
+    "ability": "叙事、镜头语言与视觉设定",
+    "cover": "images/video-covers/white-whale.webp",
+    "coverLabel": "神狩 / 白鲸",
     "coverPosition": "center"
   },
   {
@@ -83,45 +108,22 @@
     ],
     "description": "剧本创作、导演思维、叙事、镜头语言",
     "ability": "剧本创作、导演思维、叙事、镜头语言",
-    "cover": "images/domestic/friend-01.jpg",
-    "coverSecondary": "images/overseas/almost-01.jpg",
+    "cover": "images/video-covers/almost-series.webp",
     "coverLabel": "人物 · 冲突 · 未完的故事",
-    "coverPosition": "center 25%"
+    "coverPosition": "center 76%"
   },
   {
-    "id": "music",
-    "title": "音乐影像",
-    "en": "MUSIC & EXPERIMENT",
+    "id": "interactive",
+    "title": "AI互动影游",
+    "en": "AI INTERACTIVE FILM & GAME",
     "type": "video",
     "subcategories": [
-      "AI MV",
-      "概念MV",
-      "音乐视觉短片",
-      "艺术实验影像"
+      "互动影游 Demo"
     ],
-    "description": "音画结合、节奏控制、风格化表达",
-    "ability": "音画结合、节奏控制、风格化表达",
-    "cover": "",
-    "coverLabel": "RHYTHM / EMOTION / EXPERIMENT",
-    "themeCover": true
-  },
-  {
-    "id": "games",
-    "title": "游戏CG与动画",
-    "en": "CG & ANIMATION",
-    "type": "video",
-    "subcategories": [
-      "游戏宣传CG",
-      "战斗演示",
-      "角色动画",
-      "动画短片",
-      "MG动画"
-    ],
-    "description": "动态表现、动作控制、角色及场景一致性",
-    "ability": "动态表现、动作控制、角色及场景一致性",
-    "cover": "images/game-ads/duck/asset-03.webp",
-    "coverLabel": "角色 · 动作 · 世界观",
-    "themeCover": true,
-    "coverPosition": "center 28%"
+    "description": "互动叙事、角色定制与演示关卡设计。",
+    "ability": "互动叙事、视觉设定、分镜设计",
+    "cover": "images/yulinling/cover.webp",
+    "coverLabel": "雨霖铃 · 水墨互动影游",
+    "coverPosition": "center"
   }
 ]

@@ -38,51 +38,13 @@
     "detail": {}
   },
   {
-    "id": "music-placeholder",
-    "slug": "music-placeholder",
-    "title": "音乐影像 · 作品待上传",
-    "category": "music",
-    "subcategory": "AI MV",
-    "description": "作品正在整理，期待与你分享创作背后的故事。",
-    "cover": "",
-    "gallery": [],
-    "video": "",
-    "tags": [
-      "待补充"
-    ],
-    "year": null,
-    "duration": null,
-    "featured": true,
-    "placeholder": true,
-    "detail": {}
-  },
-  {
-    "id": "games-placeholder",
-    "slug": "games-placeholder",
-    "title": "游戏CG与动画 · 作品待上传",
-    "category": "games",
-    "subcategory": "游戏宣传CG",
-    "description": "作品正在整理，期待与你分享创作背后的故事。",
-    "cover": "",
-    "gallery": [],
-    "video": "",
-    "tags": [
-      "待补充"
-    ],
-    "year": null,
-    "duration": null,
-    "featured": true,
-    "placeholder": true,
-    "detail": {}
-  },
-  {
     "id": "yinpai-dryer",
     "slug": "yinpai-dryer",
     "title": "印派吹风机 · 产品TVC",
     "category": "ads",
     "subcategory": "品牌TVC",
     "description": "以浅紫色贯穿人物、空间与产品，通过发丝特写、吹风机结构展示和使用场景，呈现科技感与柔和护理的视觉表达。",
-    "cover": "images/tvc/yinpai-dryer.jpg",
+    "cover": "images/video-covers/yinpai-dryer.webp",
     "gallery": [],
     "video": "videos/tvc/yinpai-dryer.mp4",
     "tags": [
@@ -397,7 +359,14 @@
       "theme": "温柔的力量",
       "synopsis": "影片从女性与浅紫色空间的相遇展开，通过产品握持、发丝随风舒展、透明机身与电机结构等镜头，将柔和的使用体验与产品动力相连接。随后回到镜前收纳和吹发场景，以产品展示及走向光亮出口的背影完成收束。",
       "visual": "薰衣草紫贯穿人物造型、空间与产品，结合柔光、金属高光和微观发丝画面，形成科技美妆广告的细腻质感。"
-    }
+    },
+    "watchLinks": [
+      {
+        "label": "点击观看作品",
+        "url": "https://www.bilibili.com/video/BV1NuyDzLEE7/"
+      }
+    ],
+    "firstFrame": "images/video-first-frames/tvc/yinpai-dryer.webp"
   },
   {
     "id": "tea-film",
@@ -406,7 +375,7 @@
     "category": "ads",
     "subcategory": "品牌TVC",
     "description": "从明亮的校园日常出发，将纸飞机、产品瓶身、云海与鲸鱼意象串联，构建清新、轻盈的青春幻想画面。",
-    "cover": "images/tvc/tea-film.jpg",
+    "cover": "images/video-covers/tea-film.webp",
     "gallery": [],
     "video": "videos/tvc/tea-film.mp4",
     "tags": [
@@ -642,7 +611,15 @@
       "theme": "从校园日常，走进青春的幻想",
       "synopsis": "一只白色纸鹤打断了平常的课堂，带领学生们穿过走廊，奔向天空与校园交融的梦境。少女拾级而上、举起茶饮，与伙伴乘鲸穿行云海；群舞与笑脸将情绪推向高潮，最后回到水面、白花与瓶身，完成产品落版。",
       "visual": "以天空蓝、白云与校园光线建立清新基调，将奔跑的人物、巨型产品瓶和鲸背云海连接，在现实与幻想之间呈现轻盈、自由的青春情绪。"
-    }
+    },
+    "watchLinks": [
+      {
+        "label": "点击观看作品",
+        "url": "https://www.bilibili.com/video/BV11uyDz5Exp/"
+      }
+    ],
+    "firstFrame": "images/video-first-frames/tvc/tea-film.webp",
+    "coverPosition": "center 20%"
   },
   {
     "id": "fishing-game-ad",
@@ -651,7 +628,7 @@
     "category": "ads",
     "subcategory": "信息流广告",
     "description": "通过海底竞技、角色冲突和炮台升级串联剧情，以装备反差、火力反馈和冠军结果建立推广节奏。",
-    "cover": "images/game-ads/fishing.jpg",
+    "cover": "images/video-covers/fishing-game-ad.webp",
     "gallery": [],
     "video": "videos/game-ads/fishing.mp4",
     "tags": [
@@ -1118,7 +1095,15 @@
           ]
         }
       ]
-    }
+    },
+    "watchLinks": [
+      {
+        "label": "点击观看作品",
+        "url": "https://www.kuaishou.com/f/X-1gQZad3UsNcc0r"
+      }
+    ],
+    "firstFrame": "images/video-first-frames/game-ads/fishing.webp",
+    "coverFit": "contain"
   },
   {
     "id": "duck-game-ad",
@@ -1127,7 +1112,7 @@
     "category": "ads",
     "subcategory": "信息流广告",
     "description": "以城市危机为开场，通过人物变身、机械展开和对手登场，将角色差异与战斗展示结合。",
-    "cover": "images/game-ads/duck.jpg",
+    "cover": "images/video-covers/duck-game-ad.webp",
     "gallery": [],
     "video": "videos/game-ads/duck.mp4",
     "tags": [
@@ -1551,16 +1536,24 @@
           ]
         }
       ]
-    }
+    },
+    "watchLinks": [
+      {
+        "label": "点击观看作品",
+        "url": "https://www.kuaishou.com/f/X3uy8bQup0yN1v4"
+      }
+    ],
+    "firstFrame": "images/video-first-frames/game-ads/duck.webp",
+    "coverFit": "contain"
   },
   {
     "id": "divine-hunt",
     "slug": "divine-hunt",
     "title": "神狩",
-    "category": "ads",
+    "category": "shorts",
     "subcategory": "短片",
     "description": "荒漠星球上，一名装甲士兵接近废弃工业设施，却遭黑色重型机甲突袭。",
-    "cover": "images/shorts/divine-hunt.jpg",
+    "cover": "images/video-covers/divine-hunt.webp",
     "gallery": [],
     "video": "videos/shorts/divine-hunt.mp4",
     "tags": [
@@ -1752,16 +1745,23 @@
           ]
         }
       ]
-    }
+    },
+    "watchLinks": [
+      {
+        "label": "点击观看作品",
+        "url": "https://www.bilibili.com/video/BV1sfyRz4EAG/"
+      }
+    ],
+    "firstFrame": "images/video-first-frames/shorts/divine-hunt.webp"
   },
   {
     "id": "white-whale",
     "slug": "white-whale",
     "title": "白鲸",
-    "category": "ads",
+    "category": "shorts",
     "subcategory": "短片",
     "description": "浓雾笼罩海面，亚哈船长与船员发现传说中的白鲸，放下小艇追捕。",
-    "cover": "images/shorts/white-whale.jpg",
+    "cover": "images/video-covers/white-whale.webp",
     "gallery": [],
     "video": "videos/shorts/white-whale.mp4",
     "tags": [
@@ -2025,7 +2025,15 @@
           ]
         }
       ]
-    }
+    },
+    "watchLinks": [
+      {
+        "label": "点击观看作品",
+        "url": "https://www.bilibili.com/video/BV1nqySzTEY4/"
+      }
+    ],
+    "firstFrame": "images/video-first-frames/shorts/white-whale.webp",
+    "coverFit": "contain"
   },
   {
     "id": "oat-seeding",
@@ -2034,7 +2042,7 @@
     "category": "ads",
     "subcategory": "种草视频",
     "description": "以厨房口播串联谷物特写、冲泡展示和日常食用场景，用温暖的早餐氛围组织产品推荐。",
-    "cover": "images/oat/cover.jpg",
+    "cover": "images/video-covers/oat-seeding.webp",
     "gallery": [],
     "video": "videos/seeding/oat.mp4",
     "tags": [
@@ -2202,7 +2210,14 @@
           ]
         }
       ]
-    }
+    },
+    "watchLinks": [
+      {
+        "label": "点击观看作品 · 第 1 条",
+        "url": "https://www.kuaishou.com/f/X-2gq3R7eDjfklPD"
+      }
+    ],
+    "firstFrame": "images/video-first-frames/seeding/oat.webp"
   },
   {
     "id": "kettle-seeding",
@@ -2211,7 +2226,7 @@
     "category": "ads",
     "subcategory": "种草视频",
     "description": "将温控电热壶融入冲茶、咖啡、阅读与居家办公，以倒水、蒸汽及操作细节连接产品功能和生活场景。",
-    "cover": "images/seeding/kettle.jpg",
+    "cover": "images/video-covers/kettle-seeding.webp",
     "gallery": [],
     "video": "videos/seeding/kettle.mp4",
     "tags": [
@@ -2399,7 +2414,14 @@
           ]
         }
       ]
-    }
+    },
+    "watchLinks": [
+      {
+        "label": "点击观看作品",
+        "url": "https://www.kuaishou.com/f/X6d20CXh92B92ft"
+      }
+    ],
+    "firstFrame": "images/video-first-frames/seeding/kettle.webp"
   },
   {
     "id": "oat2-seeding",
@@ -2408,7 +2430,7 @@
     "category": "ads",
     "subcategory": "种草视频",
     "description": "由年轻女性在明亮厨房中推荐麦片，穿插水果燕麦碗、包装特写与数据视觉，围绕忙碌早晨的早餐选择组织信息。",
-    "cover": "images/seeding/oat2.jpg",
+    "cover": "images/video-covers/oat2-seeding.webp",
     "gallery": [],
     "video": "videos/seeding/oat2.mp4",
     "tags": [
@@ -2550,165 +2572,14 @@
           ]
         }
       ]
-    }
-  },
-  {
-    "id": "denim-seeding",
-    "slug": "denim-seeding",
-    "title": "牛仔连衣裙 · 日常穿搭展示",
-    "category": "ads",
-    "subcategory": "种草视频",
-    "description": "以模特整体展示、翻领与纽扣细节、棕色腰带和裙摆动态展开，最后通过手提包搭配呈现完整日常造型。",
-    "cover": "images/seeding/denim.jpg",
-    "gallery": [],
-    "video": "videos/seeding/denim.mp4",
-    "tags": [
-      "带货种草",
-      "产品展示"
-    ],
-    "year": null,
-    "duration": "00:35",
-    "featured": false,
-    "placeholder": false,
-    "detail": {},
-    "introduction": {
-      "theme": "日常穿搭展示",
-      "synopsis": "以模特整体展示、翻领与纽扣细节、棕色腰带和裙摆动态展开，最后通过手提包搭配呈现完整日常造型。",
-      "visual": "自然暖光与简约家居背景衬托蓝色牛仔面料，以全身和局部特写交替展示版型、材质与搭配。 片中出现的功能、营养数据与推荐表述为作品内容展示，不作为产品实际效果的验证。"
     },
-    "process": {
-      "script": [
-        "1. 剧本大纲",
-        "故事主题： 一件牛仔连衣裙打造简约、有气质的日常穿搭。",
-        "核心创意： 通过女性模特正面展示、局部细节展示和动态穿搭展示，逐步强化服装的版型、设计与整体搭配效果。",
-        "剧情结构：",
-        "整体亮相：模特正面展示牛仔连衣裙。",
-        "设计展示：突出翻领、纽扣、胸前口袋等细节。",
-        "腰部展示：展示棕色腰带与收腰效果。",
-        "版型展示：通过裙身和下摆细节表现整体剪裁。",
-        "动态展示：模特走动，展示裙摆开衩与活动状态。",
-        "穿搭收尾：模特搭配手提包，展示完整造型。",
-        "视觉风格： 现代家居空间、自然暖光、时尚穿搭展示、简约高级的服装商业摄影。",
-        "2. 完整分镜脚本",
-        "镜头/时间",
-        "景别",
-        "画面内容与动作",
-        "运镜及氛围",
-        "01 / 00-03s",
-        "全景",
-        "女模特站在明亮客厅中央，身穿蓝色牛仔连衣裙，正面面对镜头，双手轻轻整理衣领",
-        "缓慢推进，建立整体造型",
-        "02 / 03-06s",
-        "中近景",
-        "镜头切至上半身，展示翻领、双胸袋、金属纽扣及牛仔面料",
-        "缓慢推近，细节展示",
-        "03 / 06-10s",
-        "特写",
-        "模特双手放在腰部，展示棕色腰带、金属扣以及腰部收紧效果",
-        "局部特写，突出腰线",
-        "04 / 10-12s",
-        "全景",
-        "回到完整人物，模特自然站立，展示连衣裙整体比例和裙长",
-        "固定机位，展示整体版型",
-        "05 / 12-18s",
-        "特写",
-        "依次展示衣领、前襟纽扣、胸前口袋、牛仔面料纹理",
-        "多个局部镜头切换，节奏适中",
-        "06 / 18-22s",
-        "近景",
-        "镜头集中展示棕色腰带和裙身腰部区域，模特双手轻扶腰部",
-        "缓慢推进，突出收腰效果",
-        "07 / 22-26s",
-        "特写/中景",
-        "镜头向下展示裙摆前侧开衩，模特轻轻迈步，展示裙摆与腿部活动效果",
-        "轻微跟拍，突出动态",
-        "08 / 26-30s",
-        "全景",
-        "模特重新回到完整展示位置，调整站姿，展示牛仔连衣裙整体轮廓",
-        "缓慢拉远，时尚展示",
-        "09 / 30-35.2s",
-        "中景/全景",
-        "模特手持米色手提包，摆出完整穿搭造型，随后向镜头展示搭配效果",
-        "缓慢推进，优雅收尾",
-        ""
-      ],
-      "document": "documents/seeding/denim-script.docx",
-      "stages": [
-        {
-          "title": "整体造型亮相",
-          "time": "内容阶段",
-          "text": "具体画面及时间安排详见下方原始分镜脚本。"
-        },
-        {
-          "title": "面料与设计细节",
-          "time": "内容阶段",
-          "text": "具体画面及时间安排详见下方原始分镜脚本。"
-        },
-        {
-          "title": "腰线与裙摆动态",
-          "time": "内容阶段",
-          "text": "具体画面及时间安排详见下方原始分镜脚本。"
-        },
-        {
-          "title": "完整穿搭收尾",
-          "time": "内容阶段",
-          "text": "具体画面及时间安排详见下方原始分镜脚本。"
-        }
-      ],
-      "groups": [
-        {
-          "title": "模特与场景",
-          "images": [
-            {
-              "src": "images/seeding/denim/asset-01.webp",
-              "alt": "制作资产 01"
-            },
-            {
-              "src": "images/seeding/denim/asset-02.webp",
-              "alt": "制作资产 02"
-            }
-          ]
-        },
-        {
-          "title": "服装与搭配",
-          "images": [
-            {
-              "src": "images/seeding/denim/asset-03.webp",
-              "alt": "制作资产 03"
-            },
-            {
-              "src": "images/seeding/denim/asset-04.webp",
-              "alt": "制作资产 04"
-            },
-            {
-              "src": "images/seeding/denim/asset-05.webp",
-              "alt": "制作资产 05"
-            },
-            {
-              "src": "images/seeding/denim/asset-06.webp",
-              "alt": "制作资产 06"
-            }
-          ]
-        },
-        {
-          "title": "环境陈设",
-          "images": [
-            {
-              "src": "images/seeding/denim/asset-07.webp",
-              "alt": "制作资产 07"
-            },
-            {
-              "src": "images/seeding/denim/asset-08.webp",
-              "alt": "制作资产 08"
-            },
-            {
-              "src": "images/seeding/denim/asset-09.webp",
-              "alt": "制作资产 09"
-            }
-          ]
-        }
-      ]
-    }
+    "watchLinks": [
+      {
+        "label": "点击观看作品 · 第 2 条",
+        "url": "https://www.kuaishou.com/f/X6IO79sejoRQ1cT"
+      }
+    ],
+    "firstFrame": "images/video-first-frames/seeding/oat2.webp"
   },
   {
     "id": "frog-seeding",
@@ -2717,7 +2588,7 @@
     "category": "ads",
     "subcategory": "种草视频",
     "description": "通过女生展示、翻转与佩戴青蛙眼罩，结合多款表情、背面材质和绑带细节，呈现可爱造型与日常使用情境。",
-    "cover": "images/seeding/frog.jpg",
+    "cover": "images/video-covers/frog-seeding.webp",
     "gallery": [],
     "video": "videos/seeding/frog.mp4",
     "tags": [
@@ -2859,7 +2730,14 @@
           ]
         }
       ]
-    }
+    },
+    "watchLinks": [
+      {
+        "label": "点击观看作品",
+        "url": "https://www.kuaishou.com/f/X-7OvvNE1oMpFjfo"
+      }
+    ],
+    "firstFrame": "images/video-first-frames/seeding/frog.webp"
   },
   {
     "id": "childhood-friend",
@@ -2868,7 +2746,7 @@
     "category": "series",
     "subcategory": "国内AI短剧",
     "description": "陆屿进入大学，原以为能够开始自由的恋爱生活，发小林芊一却以“阿姨让我监督你”为由再次出现。两人在教室、走廊与校园日常中斗嘴、试探，表面的嫌弃之下藏着多年相伴形成的依赖与暧昧。",
-    "cover": "images/domestic/friend-01.jpg",
+    "cover": "images/video-covers/childhood-friend.webp",
     "gallery": [],
     "video": "videos/domestic/friend-01.mp4",
     "episodes": [
@@ -2876,13 +2754,15 @@
         "title": "第1集",
         "video": "videos/domestic/friend-01.mp4",
         "cover": "images/domestic/friend-01.jpg",
-        "duration": "03:08"
+        "duration": "03:08",
+        "firstFrame": "images/video-first-frames/domestic/friend-01.webp"
       },
       {
         "title": "第2集",
         "video": "videos/domestic/friend-02.mp4",
         "cover": "images/domestic/friend-02.jpg",
-        "duration": "05:09"
+        "duration": "05:09",
+        "firstFrame": "images/video-first-frames/domestic/friend-02.webp"
       }
     ],
     "tags": [
@@ -3610,7 +3490,18 @@
           ]
         }
       ]
-    }
+    },
+    "watchLinks": [
+      {
+        "label": "点击观看作品 · 第 1 集",
+        "url": "https://www.acfun.cn/v/ac49018663_2"
+      },
+      {
+        "label": "点击观看作品 · 第 2 集",
+        "url": "https://www.acfun.cn/v/ac49018663_1"
+      }
+    ],
+    "firstFrame": "images/video-first-frames/domestic/friend-01.webp"
   },
   {
     "id": "hidden-calculation",
@@ -3619,7 +3510,7 @@
     "category": "series",
     "subcategory": "国内AI短剧",
     "description": "苏晚回到爷爷家，从未带走的拐杖、药瓶和被收走的手机发现破绽，追查到老人被安置在后院杂物间的处境。救助与追责遭到未婚夫陈峰及其母刘梅阻拦，房产过户的说法又让矛盾进一步升级。当前展示第2、3集，不推断缺失集数和后续结局。",
-    "cover": "images/domestic/family-02.jpg",
+    "cover": "images/video-covers/hidden-calculation.webp",
     "gallery": [],
     "video": "videos/domestic/family-02.mp4",
     "episodes": [
@@ -3627,13 +3518,15 @@
         "title": "第2集",
         "video": "videos/domestic/family-02.mp4",
         "cover": "images/domestic/family-02.jpg",
-        "duration": "01:41"
+        "duration": "01:41",
+        "firstFrame": "images/video-first-frames/domestic/family-02.webp"
       },
       {
         "title": "第3集",
         "video": "videos/domestic/family-03.mp4",
         "cover": "images/domestic/family-03.jpg",
-        "duration": "02:14"
+        "duration": "02:14",
+        "firstFrame": "images/video-first-frames/domestic/family-03.webp"
       }
     ],
     "tags": [
@@ -4054,7 +3947,18 @@
           ]
         }
       ]
-    }
+    },
+    "watchLinks": [
+      {
+        "label": "点击观看作品 · 第 2 集",
+        "url": "https://www.bilibili.com/video/BV1UMynzYEAd/"
+      },
+      {
+        "label": "点击观看作品 · 第 3 集",
+        "url": "https://www.bilibili.com/video/BV1UMynzYEik/"
+      }
+    ],
+    "firstFrame": "images/video-first-frames/domestic/family-02.webp"
   },
   {
     "id": "almost-series",
@@ -4063,21 +3967,23 @@
     "category": "series",
     "subcategory": "海外AI短剧",
     "description": "Sienna在线上与匿名对象建立信任，现实里却因打赌传闻对Elliot充满戒心。观众逐渐知道，温柔倾听她的匿名对象正是沟通屡屡失败的Elliot。两人终于约在图书馆见面，但身份揭晓的恐惧让他在临门一刻退缩。",
-    "cover": "images/overseas/almost-01.jpg",
+    "cover": "images/video-covers/almost-series.webp",
     "gallery": [],
     "video": "videos/overseas/almost-01.mp4",
     "episodes": [
       {
         "title": "第1集",
         "video": "videos/overseas/almost-01.mp4",
-        "cover": "images/overseas/almost-01.jpg",
-        "duration": "03:51"
+        "cover": "images/video-covers/almost-series.webp",
+        "duration": "03:51",
+        "firstFrame": "images/video-first-frames/overseas/almost-01.webp"
       },
       {
         "title": "第2集",
         "video": "videos/overseas/almost-02.mp4",
-        "cover": "images/overseas/almost-02.jpg",
-        "duration": "02:15"
+        "cover": "images/video-covers/almost-series.webp",
+        "duration": "02:15",
+        "firstFrame": "images/video-first-frames/overseas/almost-02.webp"
       }
     ],
     "tags": [
@@ -5102,7 +5008,18 @@
           ]
         }
       ]
-    }
+    },
+    "watchLinks": [
+      {
+        "label": "点击观看作品 · 第 1 集",
+        "url": "https://www.bilibili.com/video/BV18UyRzPEmN/"
+      },
+      {
+        "label": "点击观看作品 · 第 2 集",
+        "url": "https://www.bilibili.com/video/BV18UyRzPE5f/"
+      }
+    ],
+    "firstFrame": "images/video-first-frames/overseas/almost-01.webp"
   },
   {
     "id": "godfather-series",
@@ -5111,21 +5028,25 @@
     "category": "series",
     "subcategory": "海外AI短剧",
     "description": "长期受到家人苛待的Mirella，被当作平息家族冲突的替嫁筹码。她将危险婚姻视为可能获得温饱的出口，却不知道亲人另有算计，而Forrest已开始审查押送队伍与她身边的人。",
-    "cover": "images/overseas/godfather-a.jpg",
+    "cover": "images/video-covers/godfather-series.webp",
     "gallery": [],
     "video": "videos/overseas/godfather-a.mp4",
     "episodes": [
       {
-        "title": "片段一",
+        "title": "第 1 集",
         "video": "videos/overseas/godfather-a.mp4",
-        "cover": "images/overseas/godfather-a.jpg",
-        "duration": "02:29"
+        "cover": "images/video-covers/godfather-series.webp",
+        "duration": "02:29",
+        "webm": "videos/overseas/godfather-a.webm",
+        "firstFrame": "images/video-first-frames/overseas/godfather-a.webp"
       },
       {
-        "title": "片段二",
+        "title": "第 2 集",
         "video": "videos/overseas/godfather-b.mp4",
-        "cover": "images/overseas/godfather-b.jpg",
-        "duration": "01:57"
+        "cover": "images/video-covers/godfather-series.webp",
+        "duration": "01:57",
+        "webm": "videos/overseas/godfather-b.webm",
+        "firstFrame": "images/video-first-frames/overseas/godfather-b.webp"
       }
     ],
     "tags": [
@@ -6002,7 +5923,18 @@
           ]
         }
       ]
-    }
+    },
+    "watchLinks": [
+      {
+        "label": "点击观看作品 · 第 1 集",
+        "url": "https://www.kuaishou.com/f/X2k33Mslf33H299"
+      },
+      {
+        "label": "点击观看作品 · 第 2 集",
+        "url": "https://www.kuaishou.com/f/X-6p0It6nf0D8hAt"
+      }
+    ],
+    "firstFrame": "images/video-first-frames/overseas/godfather-a.webp"
   },
   {
     "id": "becoming-bias-series",
@@ -6011,21 +5943,23 @@
     "category": "series",
     "subcategory": "环大陆AI短剧",
     "description": "韩道允热衷追随男团VYBE，一次路口事故之后，他醒来时却身处偶像Ro-woon的身体。面对陌生的队友、宿舍和训练生活，他一边隐藏异常，一边寻找原来的自己，在亲近偶像的惊喜与身份暴露的压力之间展开新的生活。",
-    "cover": "images/regional/becoming-bias-01.jpg",
+    "cover": "images/video-covers/becoming-bias-series.webp",
     "gallery": [],
     "video": "videos/regional/becoming-bias-01.mp4",
     "episodes": [
       {
         "title": "第1集",
         "video": "videos/regional/becoming-bias-01.mp4",
-        "cover": "images/regional/becoming-bias-01.jpg",
-        "duration": "03:11"
+        "cover": "images/video-covers/becoming-bias-series.webp",
+        "duration": "03:11",
+        "firstFrame": "images/video-first-frames/regional/becoming-bias-01.webp"
       },
       {
         "title": "第2集",
         "video": "videos/regional/becoming-bias-02.mp4",
-        "cover": "images/regional/becoming-bias-02.jpg",
-        "duration": "01:45"
+        "cover": "images/video-covers/becoming-bias-series.webp",
+        "duration": "01:45",
+        "firstFrame": "images/video-first-frames/regional/becoming-bias-02.webp"
       }
     ],
     "tags": [
@@ -6977,7 +6911,19 @@
           ]
         }
       ]
-    }
+    },
+    "watchLinks": [
+      {
+        "label": "点击观看作品 · 第 1 集",
+        "url": "https://www.acfun.cn/v/ac49018652?shareUid=78472505"
+      },
+      {
+        "label": "点击观看作品 · 第 2 集",
+        "url": "https://www.acfun.cn/v/ac49018652_2"
+      }
+    ],
+    "firstFrame": "images/video-first-frames/regional/becoming-bias-01.webp",
+    "coverFit": "contain"
   },
   {
     "id": "save-godd-series",
@@ -6986,7 +6932,7 @@
     "category": "series",
     "subcategory": "环大陆AI短剧",
     "description": "一名热爱游戏的女学生，在现实课堂与卧室日常之外，沉浸于骑士、法师和魔猪构成的冒险。手机异常亮起后，她来到陌生高原，成为身披银甲的骑士，却无法像游戏角色那样从容应对飞翼魔猪。危急时雷光降临，神秘兜帽身影出现，留下身份悬念。",
-    "cover": "images/regional/save-godd-01.jpg",
+    "cover": "images/video-covers/save-godd-series.webp",
     "gallery": [],
     "video": "videos/regional/save-godd-01.mp4",
     "episodes": [
@@ -6994,13 +6940,15 @@
         "title": "第1集",
         "video": "videos/regional/save-godd-01.mp4",
         "cover": "images/regional/save-godd-01.jpg",
-        "duration": "01:52"
+        "duration": "01:52",
+        "firstFrame": "images/video-first-frames/regional/save-godd-01.webp"
       },
       {
         "title": "第2集",
         "video": "videos/regional/save-godd-02.mp4",
         "cover": "images/regional/save-godd-02.jpg",
-        "duration": "01:23"
+        "duration": "01:23",
+        "firstFrame": "images/video-first-frames/regional/save-godd-02.webp"
       }
     ],
     "tags": [
@@ -7255,6 +7203,218 @@
           ]
         }
       ]
-    }
+    },
+    "watchLinks": [
+      {
+        "label": "点击观看作品 · 第 1 集",
+        "url": "https://www.acfun.cn/v/ac49018623?shareUid=78472505"
+      },
+      {
+        "label": "点击观看作品 · 第 2 集",
+        "url": "https://www.acfun.cn/v/ac49018623_2"
+      }
+    ],
+    "firstFrame": "images/video-first-frames/regional/save-godd-01.webp"
+  },
+  {
+    "id": "yulinling-interactive",
+    "slug": "yulinling-interactive",
+    "title": "雨霖铃 · AI互动影游 Demo",
+    "category": "interactive",
+    "subcategory": "互动影游 Demo",
+    "description": "以水墨江湖为背景，从展昭的角色定制和装备预览，演示到水乡探索、雨夜围攻与连斩结算。",
+    "cover": "images/yulinling/cover.webp",
+    "gallery": [],
+    "video": "videos/interactive/yulinling.mp4",
+    "tags": [
+      "水墨武侠",
+      "互动叙事",
+      "角色定制"
+    ],
+    "year": null,
+    "duration": "约 26.5 秒",
+    "featured": false,
+    "placeholder": false,
+    "detail": {},
+    "introduction": {
+      "theme": "剧情大纲",
+      "synopsis": "展昭在水墨江湖中踏雨寻查真相。玩家先定制他的外貌与身形，查看巨阙剑，随后从雾中水乡进入雨夜古街。街心突发围攻，展昭接连招架、反击，最终以三十连斩收束。调查目标、敌人身份与后续剧情在本段未揭示。",
+      "visual": "以水墨山水铺陈江湖氛围，用雾中水乡和暖灯古街区分探索与遭遇场景。"
+    },
+    "process": {
+      "stages": [
+        {
+          "time": "00:00–00:02.23",
+          "title": "标题",
+          "text": "云山、江水和石崖铺开，披斗笠的侠客背对镜头。片名《雨霖铃》与“开始游戏”出现。玩家选择开始，进入角色定制。"
+        },
+        {
+          "time": "00:02.23–00:04.80",
+          "title": "人物定制",
+          "text": "先看斗笠下的脸，再切环形全身预览，最后靠近眉眼。玩家可在界面选择面容、眉眼、发型或身形项目。复现时可用一次滑杆变化展示自定义反馈，再确认造型。"
+        },
+        {
+          "time": "00:04.80–00:08.97",
+          "title": "装备及加载",
+          "text": "展昭举剑，装备页切到巨阙剑和类别栏。画面转入水墨加载页，进度达到100%，文案引出踏雨寻找江湖真相。建议配剑鸣、翻页及完成提示音。"
+        },
+        {
+          "time": "00:08.97–00:13.77",
+          "title": "水乡与古街",
+          "text": "第三人称从展昭背后望向雾中的木栈桥与水边楼阁。切入古街，他沿湿亮的石路跑向街心，暖黄灯笼在檐下连成一线。人物状态、小地图、任务与技能栏叠于画面。复现时可将进入街心设为遭遇触发点。"
+        },
+        {
+          "time": "00:13.77–00:17.97",
+          "title": "遭遇和连斩",
+          "text": "敌影涌入，白光交错，界面跳出“招架”，随即出现“千钧斩”。连斩计数掠过×7和×9，接斗笠下的眉眼与横过前景的剑锋。建议用雨声、短促碰撞与计数提示衔接。"
+        },
+        {
+          "time": "00:17.97–00:26.50",
+          "title": "破势与结算",
+          "text": "环形剑光绕过街心，界面出现“破势”。展昭跃起，白光贯入街心，俯视浮出太极纹样。敌手怒吼近景切至拳部特写，随后回到展昭背影和被冲开的敌人剪影。原片结算字样为“连斩×30！无人生还。”"
+        }
+      ],
+      "script": [
+        "剧情大纲",
+        "展昭在水墨江湖中踏雨寻查真相。玩家先定制他的外貌与身形，查看巨阙剑，随后从雾中水乡进入雨夜古街。街心突发围攻，展昭接连招架、反击，最终以三十连斩收束。调查目标、敌人身份与后续剧情在本段未揭示。",
+        "演示剧本（约26.5秒）",
+        "01｜00:00–00:02.23｜标题",
+        "云山、江水和石崖铺开，披斗笠的侠客背对镜头。片名《雨霖铃》与“开始游戏”出现。玩家选择开始，进入角色定制。",
+        "02｜00:02.23–00:04.80｜人物定制",
+        "先看斗笠下的脸，再切环形全身预览，最后靠近眉眼。玩家可在界面选择面容、眉眼、发型或身形项目。复现时可用一次滑杆变化展示自定义反馈，再确认造型。",
+        "03｜00:04.80–00:08.97｜装备及加载",
+        "展昭举剑，装备页切到巨阙剑和类别栏。画面转入水墨加载页，进度达到100%，文案引出踏雨寻找江湖真相。建议配剑鸣、翻页及完成提示音。",
+        "04｜00:08.97–00:13.77｜水乡与古街",
+        "第三人称从展昭背后望向雾中的木栈桥与水边楼阁。切入古街，他沿湿亮的石路跑向街心，暖黄灯笼在檐下连成一线。人物状态、小地图、任务与技能栏叠于画面。复现时可将进入街心设为遭遇触发点。",
+        "05｜00:13.77–00:17.97｜遭遇和连斩",
+        "敌影涌入，白光交错，界面跳出“招架”，随即出现“千钧斩”。连斩计数掠过×7和×9，接斗笠下的眉眼与横过前景的剑锋。建议用雨声、短促碰撞与计数提示衔接。",
+        "06｜00:17.97–00:26.50｜破势与结算",
+        "环形剑光绕过街心，界面出现“破势”。展昭跃起，白光贯入街心，俯视浮出太极纹样。敌手怒吼近景切至拳部特写，随后回到展昭背影和被冲开的敌人剪影。原片结算字样为“连斩×30！无人生还。”",
+        "正文按画面和界面信息重构。动作音、按键反馈和触发点为制作建议。本段采用无角色对白的脚本写法。",
+        "主要资产",
+        "C01 展昭｜深色叠领袍、破边披风、竹编斗笠、束发。",
+        "C02 黑衣敌手｜终段怒吼近景人物，深色额带、束发、黑色武服。",
+        "C03 黑衣围敌｜群战代表造型，可替换脸型作为群演变体。",
+        "S01 云山江岸｜片头用的雾山、河道、石崖和枝影。",
+        "S02 水乡码头｜沿岸木楼、栈桥、泊位和雾中水面。",
+        "S03 雨夜古街｜湿青石路、木构瓦顶、灯笼和可供群战的街心空地。",
+        "P01 巨阙剑｜银灰直剑和简洁横护手。",
+        "P02 竹编斗笠｜宽檐、深色编纹。",
+        "P03 剑鞘｜狭长深色轮廓，悬挂节点推定。",
+        "P04 暖黄灯笼｜纸质灯罩与深色挂件。",
+        "人物白底四格为正脸、侧脸、正立正面颈下至鞋底、正立背面同范围。场景上格45度斜俯视，下格垂直俯瞰。道具白底六视图顺序为上、下、左、右、前、后。遮挡处与未见角度依据原片画面补全。捏脸滑杆、技能文字、HUD及太极冲击波为后期叠加层。"
+      ],
+      "document": "docs/yulinling-outline-script.docx",
+      "groups": [
+        {
+          "title": "UI界面设计",
+          "images": [
+            {
+              "src": "images/yulinling/ui-start.webp",
+              "alt": "开始界面：水墨山水与书法标题交代世界观，中央按钮突出开始入口。"
+            },
+            {
+              "src": "images/yulinling/ui-character.webp",
+              "alt": "角色定制：左侧切换部位，中央预览造型，右侧滑杆用于细调眉眼。"
+            },
+            {
+              "src": "images/yulinling/ui-equipment.webp",
+              "alt": "装备界面：用列表、角色预览和属性面板分开呈现武器、招式与数值。"
+            },
+            {
+              "src": "images/yulinling/ui-loading.webp",
+              "alt": "加载界面：以墨圈承载进度，用卷轴提示延续水墨风格。"
+            },
+            {
+              "src": "images/yulinling/ui-exploration.webp",
+              "alt": "探索界面：状态、地图、任务和技能分布在屏幕边缘，中央留给水乡场景。"
+            },
+            {
+              "src": "images/yulinling/ui-combat.webp",
+              "alt": "战斗界面：状态条和技能图标保留在边缘，以大字强化「千钧斩」反馈。"
+            },
+            {
+              "src": "images/yulinling/ui-result.webp",
+              "alt": "结算界面：用横贯画面的书法大字呈现 30 连斩结果。"
+            }
+          ]
+        },
+        {
+          "title": "人物设定",
+          "images": [
+            {
+              "src": "images/yulinling/asset-02.webp",
+              "alt": "展昭 · 斗笠造型"
+            },
+            {
+              "src": "images/yulinling/asset-01.webp",
+              "alt": "黑衣敌手"
+            },
+            {
+              "src": "images/yulinling/asset-03.webp",
+              "alt": "黑衣围敌"
+            }
+          ]
+        },
+        {
+          "title": "场景设定",
+          "images": [
+            {
+              "src": "images/yulinling/asset-05.webp",
+              "alt": "云山江岸 · 片头气氛"
+            },
+            {
+              "src": "images/yulinling/asset-08.webp",
+              "alt": "云山江岸 · 地形视图"
+            },
+            {
+              "src": "images/yulinling/asset-07.webp",
+              "alt": "雾中水乡 · 码头与木楼"
+            },
+            {
+              "src": "images/yulinling/asset-12.webp",
+              "alt": "水乡码头 · 暖色版本"
+            },
+            {
+              "src": "images/yulinling/asset-04.webp",
+              "alt": "雨夜古街 · 夜景"
+            },
+            {
+              "src": "images/yulinling/asset-13.webp",
+              "alt": "雨夜古街 · 街心与建筑布局"
+            }
+          ]
+        },
+        {
+          "title": "道具设定",
+          "images": [
+            {
+              "src": "images/yulinling/asset-09.webp",
+              "alt": "巨阙剑"
+            },
+            {
+              "src": "images/yulinling/asset-06.webp",
+              "alt": "竹编斗笠"
+            },
+            {
+              "src": "images/yulinling/asset-10.webp",
+              "alt": "剑鞘"
+            },
+            {
+              "src": "images/yulinling/asset-11.webp",
+              "alt": "暖黄灯笼"
+            }
+          ]
+        }
+      ]
+    },
+    "watchLinks": [
+      {
+        "label": "点击观看作品",
+        "url": "https://www.acfun.cn/v/ac49033643?shareUid=78472505"
+      }
+    ],
+    "firstFrame": "images/video-first-frames/interactive/yulinling.webp",
+    "coverFit": "contain"
   }
 ]

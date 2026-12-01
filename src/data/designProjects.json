@@ -1,21 +1,146 @@
 [
   {
-    "id": "brand-placeholder",
-    "slug": "brand-placeholder",
-    "title": "品牌与营销视觉 · 作品待上传",
+    "id": "cincin-complete",
+    "slug": "cincin-complete",
+    "title": "CinCin · 品牌全案",
     "category": "brand",
     "subcategory": "品牌全案",
-    "description": "作品正在整理，期待与你分享创作背后的故事。",
-    "cover": "",
-    "gallery": [],
+    "description": "以深绿、米白和手绘动物为主要视觉，把轻松的餐饮氛围延展到外带杯、印刷物、宣传海报和店面。",
+    "cover": "images/brand-full-cases/cincin-complete/16.webp",
+    "gallery": [
+      {
+        "src": "images/brand-full-cases/cincin-complete/16.webp",
+        "alt": "CinCin · 品牌标志",
+        "group": "品牌理念与标志"
+      },
+      {
+        "src": "images/brand-full-cases/cincin-complete/17.webp",
+        "alt": "CinCin · 品牌理念",
+        "group": "品牌理念与标志"
+      },
+      {
+        "src": "images/brand-full-cases/cincin-complete/18.webp",
+        "alt": "CinCin · 动物插画一",
+        "group": "主题插画"
+      },
+      {
+        "src": "images/brand-full-cases/cincin-complete/19.webp",
+        "alt": "CinCin · 动物插画二",
+        "group": "主题插画"
+      },
+      {
+        "src": "images/brand-full-cases/cincin-complete/20.webp",
+        "alt": "CinCin · 标志印刷应用",
+        "group": "标志与印刷物料"
+      },
+      {
+        "src": "images/brand-full-cases/cincin-complete/23.webp",
+        "alt": "CinCin · 品牌印刷物",
+        "group": "标志与印刷物料"
+      },
+      {
+        "src": "images/brand-full-cases/cincin-complete/24.webp",
+        "alt": "CinCin · 纸质物料",
+        "group": "标志与印刷物料"
+      },
+      {
+        "src": "images/brand-full-cases/cincin-complete/21.webp",
+        "alt": "CinCin · 外带咖啡杯",
+        "group": "餐饮用品与场景"
+      },
+      {
+        "src": "images/brand-full-cases/cincin-complete/25.webp",
+        "alt": "CinCin · 餐具与咖啡场景",
+        "group": "餐饮用品与场景"
+      },
+      {
+        "src": "images/brand-full-cases/cincin-complete/26.webp",
+        "alt": "CinCin · 户外宣传海报",
+        "group": "户外与店面宣传"
+      },
+      {
+        "src": "images/brand-full-cases/cincin-complete/27.webp",
+        "alt": "CinCin · 店面海报",
+        "group": "户外与店面宣传"
+      }
+    ],
     "video": "",
     "tags": [
-      "待补充"
+      "品牌全案",
+      "视觉识别",
+      "包装设计"
     ],
     "year": null,
     "duration": null,
     "featured": true,
-    "placeholder": true,
+    "placeholder": false,
+    "detail": {}
+  },
+  {
+    "id": "coco-complete",
+    "slug": "coco-complete",
+    "title": "COCO 可可咖啡 · 品牌全案",
+    "category": "brand",
+    "subcategory": "品牌全案",
+    "description": "以亮蓝和白色为主，围绕咖啡杯里的卡通角色设计漫画图案，并应用到外带杯、咖啡条包装、礼袋和门店招牌。",
+    "cover": "images/brand-full-cases/coco-complete/28.webp",
+    "gallery": [
+      {
+        "src": "images/brand-full-cases/coco-complete/28.webp",
+        "alt": "COCO 可可咖啡 · 品牌标志",
+        "group": "品牌标志"
+      },
+      {
+        "src": "images/brand-full-cases/coco-complete/29.webp",
+        "alt": "COCO 可可咖啡 · 品牌角色与主视觉",
+        "group": "角色与漫画图案"
+      },
+      {
+        "src": "images/brand-full-cases/coco-complete/30.webp",
+        "alt": "COCO 可可咖啡 · 漫画图案",
+        "group": "角色与漫画图案"
+      },
+      {
+        "src": "images/brand-full-cases/coco-complete/31.webp",
+        "alt": "COCO 可可咖啡 · 外带杯与提盒",
+        "group": "杯具与咖啡包装"
+      },
+      {
+        "src": "images/brand-full-cases/coco-complete/32.webp",
+        "alt": "COCO 可可咖啡 · 条装包装",
+        "group": "杯具与咖啡包装"
+      },
+      {
+        "src": "images/brand-full-cases/coco-complete/33.webp",
+        "alt": "COCO 可可咖啡 · 包装袋与手提袋",
+        "group": "杯具与咖啡包装"
+      },
+      {
+        "src": "images/brand-full-cases/coco-complete/36.webp",
+        "alt": "COCO 可可咖啡 · 咖啡包装展示",
+        "group": "杯具与咖啡包装"
+      },
+      {
+        "src": "images/brand-full-cases/coco-complete/34.webp",
+        "alt": "COCO 可可咖啡 · 图案胶带",
+        "group": "品牌物料"
+      },
+      {
+        "src": "images/brand-full-cases/coco-complete/35.webp",
+        "alt": "COCO 可可咖啡 · 门店招牌",
+        "group": "门店招牌"
+      }
+    ],
+    "video": "",
+    "tags": [
+      "品牌全案",
+      "视觉识别",
+      "包装设计"
+    ],
+    "year": null,
+    "duration": null,
+    "featured": true,
+    "placeholder": false,
     "detail": {}
   },
   {
@@ -40,8 +165,8 @@
   {
     "id": "concept-placeholder",
     "slug": "concept-placeholder",
-    "title": "IP与概念设计 · 作品待上传",
-    "category": "concept",
+    "title": "IP形象设计 · 作品待上传",
+    "category": "ip",
     "subcategory": "IP形象设计",
     "description": "作品正在整理，期待与你分享创作背后的故事。",
     "cover": "",
@@ -59,6 +184,7 @@
   {
     "id": "qingxu-main",
     "slug": "qingxu-main",
+    "hideDetailCover": true,
     "title": "VEZE 卸妆油 · 电商主图系列",
     "category": "ecommerce",
     "subcategory": "电商主图",
@@ -164,7 +290,8 @@
     "placeholder": false,
     "detail": {
       "concept": "围绕产品认知、原料故事、质地表现与使用引导展开连续叙事。采用暖棕渐变、琥珀色瓶身、肌肤特写和线性图标，结合分步说明与信息卡片建立清晰的阅读节奏。"
-    }
+    },
+    "coverPosition": "center 15%"
   },
   {
     "id": "qingxu-banner",
@@ -192,7 +319,8 @@
     "placeholder": false,
     "detail": {
       "concept": "通过左右分区平衡信息与产品表现，以琥珀色高光聚焦瓶身，适配电商横幅展示。"
-    }
+    },
+    "coverFit": "contain"
   },
   {
     "id": "qingxu-h5",
@@ -220,7 +348,8 @@
     "placeholder": false,
     "detail": {
       "concept": "三屏依次安排主视觉、成分解析与使用引导，以统一导航和按钮样式形成系列感；此处展示H5视觉设计稿。"
-    }
+    },
+    "coverFit": "contain"
   },
   {
     "id": "qingxu-poster",
@@ -248,13 +377,14 @@
     "placeholder": false,
     "detail": {
       "concept": "通过倾斜瓶身、木质支撑和纵向油流建立视觉动势，以大标题和三组图标组织信息。"
-    }
+    },
+    "coverPosition": "center 55%"
   },
   {
     "id": "angry-goose",
     "slug": "angry-goose",
     "title": "怒鹅 · IP形象设计",
-    "category": "concept",
+    "category": "ip",
     "subcategory": "IP形象设计",
     "description": "以奶油白、活力橙与酷感黑构成角色配色，结合渔夫帽、咖啡杯和高帮鞋，展示三视图及日常表情动作。",
     "cover": "images/character-ips/angry-goose.webp",
@@ -276,13 +406,14 @@
     "placeholder": false,
     "detail": {
       "concept": "以奶油白、活力橙与酷感黑构成角色配色，结合渔夫帽、咖啡杯和高帮鞋，展示三视图及日常表情动作。"
-    }
+    },
+    "coverFit": "contain"
   },
   {
     "id": "crimson-sakura",
     "slug": "crimson-sakura",
     "title": "赤樱 · IP形象设计",
-    "category": "concept",
+    "category": "ip",
     "subcategory": "IP形象设计",
     "description": "以赤红鬼面、樱花服饰与行旅背包塑造角色，展示细节解析、配色方案、三视图及动作姿态。",
     "cover": "images/character-ips/crimson-sakura.webp",
@@ -304,13 +435,14 @@
     "placeholder": false,
     "detail": {
       "concept": "以赤红鬼面、樱花服饰与行旅背包塑造角色，展示细节解析、配色方案、三视图及动作姿态。"
-    }
+    },
+    "coverFit": "contain"
   },
   {
     "id": "shark-isle",
     "slug": "shark-isle",
     "title": "鲨屿 · IP形象设计",
-    "category": "concept",
+    "category": "ip",
     "subcategory": "IP形象设计",
     "description": "以冰蓝鲨鱼帽衫、卷发和尾鳍背包构建潮趣角色，展示三视图、细节解析与动作设计。",
     "cover": "images/character-ips/shark-isle.webp",
@@ -332,488 +464,778 @@
     "placeholder": false,
     "detail": {
       "concept": "以冰蓝鲨鱼帽衫、卷发和尾鳍背包构建潮趣角色，展示三视图、细节解析与动作设计。"
-    }
+    },
+    "coverFit": "contain"
   },
   {
-    "id": "poster-ripe-season",
-    "slug": "poster-ripe-season",
-    "title": "这一季，刚好熟",
+    "id": "poster-open-mind",
+    "slug": "poster-open-mind",
+    "title": "打开脑洞",
     "category": "concept",
     "subcategory": "海报设计",
-    "description": "以苹果特写与红白文字构成画面，将季节主题与果实质感结合。",
-    "cover": "images/posters/poster-01.jpg",
+    "description": "以夸张的人像合成叠放灯泡、书本与地球仪，把想象力变成可见的场景。",
+    "cover": "images/posters-latest/poster-open-mind.webp",
     "gallery": [
       {
-        "src": "images/posters/poster-01.jpg",
-        "alt": "这一季，刚好熟"
+        "src": "images/posters-latest/poster-open-mind.webp",
+        "alt": "打开脑洞"
       }
     ],
     "video": "",
     "tags": [
-      "海报设计",
-      "单张海报"
+      "海报设计"
     ],
     "year": null,
     "duration": null,
     "featured": false,
     "placeholder": false,
-    "detail": {
-      "concept": "以苹果特写与红白文字构成画面，将季节主题与果实质感结合。"
-    }
+    "detail": {},
+    "coverFit": "contain"
   },
   {
-    "id": "poster-city-walk",
-    "slug": "poster-city-walk",
-    "title": "漫步街途 · 细品都市寻常",
+    "id": "poster-vainly-hope",
+    "slug": "poster-vainly-hope",
+    "title": "Vainly Hope",
     "category": "concept",
     "subcategory": "海报设计",
-    "description": "通过人物剪贴、城市街景、涂鸦与醒目标题表达城市漫步主题。",
-    "cover": "images/posters/poster-02.webp",
+    "description": "蓝白大字、黑白肖像和交错字带构成三栏节奏，突出五亿浏览量主题。",
+    "cover": "images/posters-latest/poster-vainly-hope.webp",
     "gallery": [
       {
-        "src": "images/posters/poster-02.webp",
-        "alt": "漫步街途 · 细品都市寻常"
+        "src": "images/posters-latest/poster-vainly-hope.webp",
+        "alt": "Vainly Hope"
       }
     ],
     "video": "",
     "tags": [
-      "海报设计",
-      "单张海报"
+      "海报设计"
     ],
     "year": null,
     "duration": null,
     "featured": false,
     "placeholder": false,
-    "detail": {
-      "concept": "通过人物剪贴、城市街景、涂鸦与醒目标题表达城市漫步主题。"
-    }
+    "detail": {},
+    "coverFit": "contain"
   },
   {
-    "id": "poster-falling-flying",
-    "slug": "poster-falling-flying",
+    "id": "poster-lost-in-japan",
+    "slug": "poster-lost-in-japan",
+    "title": "Lost in Japan",
+    "category": "concept",
+    "subcategory": "海报设计",
+    "description": "把东京街景、列车与旅行票据拼贴在人物周围，用粗体红字强化探索感。",
+    "cover": "images/posters-latest/poster-lost-in-japan.webp",
+    "gallery": [
+      {
+        "src": "images/posters-latest/poster-lost-in-japan.webp",
+        "alt": "Lost in Japan"
+      }
+    ],
+    "video": "",
+    "tags": [
+      "海报设计"
+    ],
+    "year": null,
+    "duration": null,
+    "featured": false,
+    "placeholder": false,
+    "detail": {},
+    "coverFit": "contain"
+  },
+  {
+    "id": "poster-kwetiau",
+    "slug": "poster-kwetiau",
+    "title": "粿条女孩",
+    "category": "concept",
+    "subcategory": "海报设计",
+    "description": "用亮黄底色、手写大字和食物贴纸表现街头餐饮的热闹气氛。",
+    "cover": "images/posters-latest/poster-kwetiau.webp",
+    "gallery": [
+      {
+        "src": "images/posters-latest/poster-kwetiau.webp",
+        "alt": "粿条女孩"
+      }
+    ],
+    "video": "",
+    "tags": [
+      "海报设计"
+    ],
+    "year": null,
+    "duration": null,
+    "featured": false,
+    "placeholder": false,
+    "detail": {},
+    "coverFit": "contain"
+  },
+  {
+    "id": "poster-hold-your-vision",
+    "slug": "poster-hold-your-vision",
+    "title": "Hold Your Vision",
+    "category": "concept",
+    "subcategory": "海报设计",
+    "description": "撕纸拼贴叠加眼镜特写与紫色衬线字，让视线成为画面的焦点。",
+    "cover": "images/posters-latest/poster-hold-your-vision.webp",
+    "gallery": [
+      {
+        "src": "images/posters-latest/poster-hold-your-vision.webp",
+        "alt": "Hold Your Vision"
+      }
+    ],
+    "video": "",
+    "tags": [
+      "海报设计"
+    ],
+    "year": null,
+    "duration": null,
+    "featured": false,
+    "placeholder": false,
+    "detail": {},
+    "coverFit": "contain"
+  },
+  {
+    "id": "poster-embracing-nature",
+    "slug": "poster-embracing-nature",
+    "title": "整点自然",
+    "category": "concept",
+    "subcategory": "海报设计",
+    "description": "将鲜黄边框、草地和拟人化造型组合，呈现轻松俏皮的户外场景。",
+    "cover": "images/posters-latest/poster-embracing-nature.webp",
+    "gallery": [
+      {
+        "src": "images/posters-latest/poster-embracing-nature.webp",
+        "alt": "整点自然"
+      }
+    ],
+    "video": "",
+    "tags": [
+      "海报设计"
+    ],
+    "year": null,
+    "duration": null,
+    "featured": false,
+    "placeholder": false,
+    "detail": {},
+    "coverFit": "contain"
+  },
+  {
+    "id": "poster-go-wild",
+    "slug": "poster-go-wild",
+    "title": "去野吧",
+    "category": "concept",
+    "subcategory": "海报设计",
+    "description": "以风中的人物和草地为主体，用白色相框和粗黑字表现夏日出游的活力。",
+    "cover": "images/posters-latest/poster-go-wild.webp",
+    "gallery": [
+      {
+        "src": "images/posters-latest/poster-go-wild.webp",
+        "alt": "去野吧"
+      }
+    ],
+    "video": "",
+    "tags": [
+      "海报设计"
+    ],
+    "year": null,
+    "duration": null,
+    "featured": false,
+    "placeholder": false,
+    "detail": {},
+    "coverFit": "contain"
+  },
+  {
+    "id": "poster-panther",
+    "slug": "poster-panther",
+    "title": "Panther · 高卷杏",
+    "category": "concept",
+    "subcategory": "海报设计",
+    "description": "以漫画分格、网点纹理和粉青撞色组织人物肖像与角色符号。",
+    "cover": "images/posters-latest/poster-panther.webp",
+    "gallery": [
+      {
+        "src": "images/posters-latest/poster-panther.webp",
+        "alt": "Panther · 高卷杏"
+      }
+    ],
+    "video": "",
+    "tags": [
+      "海报设计"
+    ],
+    "year": null,
+    "duration": null,
+    "featured": false,
+    "placeholder": false,
+    "detail": {},
+    "coverFit": "contain"
+  },
+  {
+    "id": "poster-lelecha",
+    "slug": "poster-lelecha",
+    "title": "真奶煮珍奶",
+    "category": "concept",
+    "subcategory": "海报设计",
+    "description": "用复古绿瓷砖、红色座椅和立体大字突出两款珍奶。",
+    "cover": "images/posters-latest/poster-lelecha.webp",
+    "gallery": [
+      {
+        "src": "images/posters-latest/poster-lelecha.webp",
+        "alt": "真奶煮珍奶"
+      }
+    ],
+    "video": "",
+    "tags": [
+      "海报设计"
+    ],
+    "year": null,
+    "duration": null,
+    "featured": false,
+    "placeholder": false,
+    "detail": {},
+    "coverFit": "contain"
+  },
+  {
+    "id": "poster-game-on-tennis",
+    "slug": "poster-game-on-tennis",
+    "title": "Game On: Ready for Tennis!",
+    "category": "concept",
+    "subcategory": "海报设计",
+    "description": "借网球场绿白配色与社交动态卡片，把球场元素和运动穿搭放在同一画面。",
+    "cover": "images/posters-latest/poster-game-on-tennis.webp",
+    "gallery": [
+      {
+        "src": "images/posters-latest/poster-game-on-tennis.webp",
+        "alt": "Game On: Ready for Tennis!"
+      }
+    ],
+    "video": "",
+    "tags": [
+      "海报设计"
+    ],
+    "year": null,
+    "duration": null,
+    "featured": false,
+    "placeholder": false,
+    "detail": {},
+    "coverFit": "contain"
+  },
+  {
+    "id": "poster-apple",
+    "slug": "poster-apple",
+    "title": "Apple",
+    "category": "concept",
+    "subcategory": "海报设计",
+    "description": "在蓝底上排列红苹果、选框与磨砂纹理，用心形咬痕串起画面。",
+    "cover": "images/posters-latest/poster-apple.webp",
+    "gallery": [
+      {
+        "src": "images/posters-latest/poster-apple.webp",
+        "alt": "Apple"
+      }
+    ],
+    "video": "",
+    "tags": [
+      "海报设计"
+    ],
+    "year": null,
+    "duration": null,
+    "featured": false,
+    "placeholder": false,
+    "detail": {},
+    "coverFit": "contain"
+  },
+  {
+    "id": "poster-pixury-explore",
+    "slug": "poster-pixury-explore",
+    "title": "Pixury · Explore",
+    "category": "concept",
+    "subcategory": "海报设计",
+    "description": "用透视大字和冷调光线拉开空间，将牛仔包放在前景突出材质。",
+    "cover": "images/posters-latest/poster-pixury-explore.webp",
+    "gallery": [
+      {
+        "src": "images/posters-latest/poster-pixury-explore.webp",
+        "alt": "Pixury · Explore"
+      }
+    ],
+    "video": "",
+    "tags": [
+      "海报设计"
+    ],
+    "year": null,
+    "duration": null,
+    "featured": false,
+    "placeholder": false,
+    "detail": {},
+    "coverFit": "contain"
+  },
+  {
+    "id": "poster-between-falling-flying",
+    "slug": "poster-between-falling-flying",
     "title": "Between Falling and Flying",
     "category": "concept",
     "subcategory": "海报设计",
-    "description": "以鱼眼视角、天空与人物动态构建空间张力，结合大字号英文排版。",
-    "cover": "images/posters/poster-03.jpg",
+    "description": "用鱼眼透视、仰拍人物和弧形大字表现坠落与飞行之间的张力。",
+    "cover": "images/posters-latest/poster-between-falling-flying.webp",
     "gallery": [
       {
-        "src": "images/posters/poster-03.jpg",
+        "src": "images/posters-latest/poster-between-falling-flying.webp",
         "alt": "Between Falling and Flying"
       }
     ],
     "video": "",
     "tags": [
-      "海报设计",
-      "单张海报"
+      "海报设计"
     ],
     "year": null,
     "duration": null,
     "featured": false,
     "placeholder": false,
-    "detail": {
-      "concept": "以鱼眼视角、天空与人物动态构建空间张力，结合大字号英文排版。"
-    }
+    "detail": {},
+    "coverFit": "contain"
   },
   {
-    "id": "poster-iced-coffee",
-    "slug": "poster-iced-coffee",
-    "title": "Iced Coffee · 即刻畅饮",
+    "id": "poster-material-rebirth",
+    "slug": "poster-material-rebirth",
+    "title": "物与再生",
     "category": "concept",
     "subcategory": "海报设计",
-    "description": "以冰块与咖啡的近景质感为中心，使用暖棕与奶油色组织产品信息。",
-    "cover": "images/posters/poster-04.jpg",
+    "description": "让蓝色文字沿绿色玻璃瓶轮廓延伸，引出玻璃回收与再利用主题。",
+    "cover": "images/posters-latest/poster-material-rebirth.webp",
     "gallery": [
       {
-        "src": "images/posters/poster-04.jpg",
-        "alt": "Iced Coffee · 即刻畅饮"
+        "src": "images/posters-latest/poster-material-rebirth.webp",
+        "alt": "物与再生"
       }
     ],
     "video": "",
     "tags": [
-      "海报设计",
-      "单张海报"
+      "海报设计"
     ],
     "year": null,
     "duration": null,
     "featured": false,
     "placeholder": false,
-    "detail": {
-      "concept": "以冰块与咖啡的近景质感为中心，使用暖棕与奶油色组织产品信息。"
-    }
+    "detail": {},
+    "coverFit": "contain"
   },
   {
-    "id": "poster-seeking-fresh",
-    "slug": "poster-seeking-fresh",
-    "title": "城市探鲜行动",
+    "id": "poster-vinafunk",
+    "slug": "poster-vinafunk",
+    "title": "Vinafunk · DJ Dino",
     "category": "concept",
     "subcategory": "海报设计",
-    "description": "结合产品、角色形象与城市漫步元素，采用拼贴与贴纸式信息排版。",
-    "cover": "images/posters/poster-05.webp",
+    "description": "以红黑剪贴字、人物和唱盘拼贴呈现音乐活动的现场感。",
+    "cover": "images/posters-latest/poster-vinafunk.webp",
     "gallery": [
       {
-        "src": "images/posters/poster-05.webp",
-        "alt": "城市探鲜行动"
+        "src": "images/posters-latest/poster-vinafunk.webp",
+        "alt": "Vinafunk · DJ Dino"
       }
     ],
     "video": "",
     "tags": [
-      "海报设计",
-      "单张海报"
+      "海报设计"
     ],
     "year": null,
     "duration": null,
     "featured": false,
     "placeholder": false,
-    "detail": {
-      "concept": "结合产品、角色形象与城市漫步元素，采用拼贴与贴纸式信息排版。"
-    }
+    "detail": {},
+    "coverFit": "contain"
   },
   {
-    "id": "poster-rio-summer",
-    "slug": "poster-rio-summer",
-    "title": "夏日清爽 · 微醺刚刚好",
-    "category": "concept",
-    "subcategory": "海报设计",
-    "description": "以冰蓝色、水花与草莓元素构成清爽的饮品视觉。",
-    "cover": "images/posters/poster-06.webp",
-    "gallery": [
-      {
-        "src": "images/posters/poster-06.webp",
-        "alt": "夏日清爽 · 微醺刚刚好"
-      }
-    ],
-    "video": "",
-    "tags": [
-      "海报设计",
-      "单张海报"
-    ],
-    "year": null,
-    "duration": null,
-    "featured": false,
-    "placeholder": false,
-    "detail": {
-      "concept": "以冰蓝色、水花与草莓元素构成清爽的饮品视觉。"
-    }
-  },
-  {
-    "id": "poster-campus-series",
-    "slug": "poster-campus-series",
-    "title": "重生之我是爽文大学生 · 系列海报",
-    "category": "concept",
-    "subcategory": "海报设计",
-    "description": "三张校园主题系列海报，依次展示找搭子、共享打印与共享出行，以漫画分镜、网点纹理和不同主题色保持统一。",
-    "cover": "images/posters/poster-07.webp",
-    "gallery": [
-      {
-        "src": "images/posters/poster-07.webp",
-        "alt": "重生之我是爽文大学生 · 系列海报 · 1"
-      },
-      {
-        "src": "images/posters/poster-08.webp",
-        "alt": "重生之我是爽文大学生 · 系列海报 · 2"
-      },
-      {
-        "src": "images/posters/poster-09.webp",
-        "alt": "重生之我是爽文大学生 · 系列海报 · 3"
-      }
-    ],
-    "video": "",
-    "tags": [
-      "海报设计",
-      "系列海报"
-    ],
-    "year": null,
-    "duration": null,
-    "featured": false,
-    "placeholder": false,
-    "detail": {
-      "concept": "三张校园主题系列海报，依次展示找搭子、共享打印与共享出行，以漫画分镜、网点纹理和不同主题色保持统一。"
-    }
-  },
-  {
-    "id": "poster-collage-series",
-    "slug": "poster-collage-series",
-    "title": "青春出发 · 拼贴系列海报",
-    "category": "concept",
-    "subcategory": "海报设计",
-    "description": "四张系列海报依次呈现艺术留学申请、作品集指导、旅游搭子与香港出行主题，以人物剪贴、纸张纹理和醒目字块形成共同视觉语言。",
-    "cover": "images/posters/poster-10.webp",
-    "gallery": [
-      {
-        "src": "images/posters/poster-10.webp",
-        "alt": "青春出发 · 拼贴系列海报 · 1"
-      },
-      {
-        "src": "images/posters/poster-11.webp",
-        "alt": "青春出发 · 拼贴系列海报 · 2"
-      },
-      {
-        "src": "images/posters/poster-12.webp",
-        "alt": "青春出发 · 拼贴系列海报 · 3"
-      },
-      {
-        "src": "images/posters/poster-13.webp",
-        "alt": "青春出发 · 拼贴系列海报 · 4"
-      }
-    ],
-    "video": "",
-    "tags": [
-      "海报设计",
-      "系列海报"
-    ],
-    "year": null,
-    "duration": null,
-    "featured": false,
-    "placeholder": false,
-    "detail": {
-      "concept": "四张系列海报依次呈现艺术留学申请、作品集指导、旅游搭子与香港出行主题，以人物剪贴、纸张纹理和醒目字块形成共同视觉语言。"
-    }
-  },
-  {
-    "id": "window-dream",
-    "slug": "window-dream",
-    "title": "海岛奇趣派对",
+    "id": "illustration-neon-city",
+    "slug": "illustration-neon-city",
+    "title": "星光之城",
     "category": "concept",
     "subcategory": "插画设计",
-    "description": "以高饱和蓝色海浪与热带绿植构建夏日海岛场景，结合冲浪、垂钓、水枪和夸张卡通角色，呈现热闹、幽默的群像插画。",
-    "cover": "images/illustrations/island-party.webp",
+    "description": "用青绿与金色勾勒夜城，将瓶身、建筑和星光叠成一幅幻想街景。",
+    "cover": "images/illustrations-latest/illustration-neon-city.webp",
     "gallery": [
       {
-        "src": "images/illustrations/island-party.webp",
-        "alt": "海岛奇趣派对 · 插画设计"
+        "src": "images/illustrations-latest/illustration-neon-city.webp",
+        "alt": "星光之城"
       }
     ],
     "video": "",
     "tags": [
-      "插画设计",
-      "卡通群像",
-      "色彩表现"
+      "插画设计"
     ],
     "year": null,
     "duration": null,
     "featured": false,
     "placeholder": false,
-    "detail": {
-      "concept": "通过中心角色、环绕式浪花和前后景植物形成丰富层次，以粗线条、鲜明色块与夸张表情强化画面的动感和趣味。"
-    }
+    "detail": {}
   },
   {
-    "id": "auspicious-spring",
-    "slug": "auspicious-spring",
-    "title": "想象力的远航",
+    "id": "illustration-fantasy-boutique",
+    "slug": "illustration-fantasy-boutique",
+    "title": "梦境陈列室",
     "category": "concept",
     "subcategory": "插画设计",
-    "description": "以书本为起点，将人物、飞鸟、机器人、星球与旅行场景编织成幻想世界。暖金与橙红主色搭配青绿色点缀，让阅读、创作与探索汇入同一幅叙事画面。",
-    "cover": "images/illustrations/imagination-voyage.webp",
+    "description": "以柔和米色描绘层叠陈列台，穿插动物、器物和花卉，营造微缩世界的纵深感。",
+    "cover": "images/illustrations-latest/illustration-fantasy-boutique.webp",
     "gallery": [
       {
-        "src": "images/illustrations/imagination-voyage.webp",
-        "alt": "想象力的远航 · 插画设计"
+        "src": "images/illustrations-latest/illustration-fantasy-boutique.webp",
+        "alt": "梦境陈列室"
       }
     ],
     "video": "",
     "tags": [
-      "插画设计",
-      "幻想叙事",
-      "色彩表现"
+      "插画设计"
     ],
     "year": null,
     "duration": null,
     "featured": false,
     "placeholder": false,
-    "detail": {
-      "concept": "以流动云浪与线条连接多组叙事元素，结合疏密对比和冷暖色彩组织画面，呈现传统装饰语言与科技想象交织的视觉体验。"
-    }
+    "detail": {}
   },
   {
-    "id": "type-nature-zero",
-    "slug": "type-nature-zero",
-    "title": "自然归零",
+    "id": "illustration-golden-tide",
+    "slug": "illustration-golden-tide",
+    "title": "金色潮汐",
+    "category": "concept",
+    "subcategory": "插画设计",
+    "description": "让金橙色的建筑与深蓝色的浪形线条交错，构成流动的城市景观。",
+    "cover": "images/illustrations-latest/illustration-golden-tide.webp",
+    "gallery": [
+      {
+        "src": "images/illustrations-latest/illustration-golden-tide.webp",
+        "alt": "金色潮汐"
+      }
+    ],
+    "video": "",
+    "tags": [
+      "插画设计"
+    ],
+    "year": null,
+    "duration": null,
+    "featured": false,
+    "placeholder": false,
+    "detail": {}
+  },
+  {
+    "id": "illustration-flower-valley",
+    "slug": "illustration-flower-valley",
+    "title": "山谷花径",
+    "category": "concept",
+    "subcategory": "插画设计",
+    "description": "以大片绿色山丘和粉色花朵围出一条小径，让人物成为山野风景里的视觉落点。",
+    "cover": "images/illustrations-latest/illustration-flower-valley.webp",
+    "gallery": [
+      {
+        "src": "images/illustrations-latest/illustration-flower-valley.webp",
+        "alt": "山谷花径"
+      }
+    ],
+    "video": "",
+    "tags": [
+      "插画设计"
+    ],
+    "year": null,
+    "duration": null,
+    "featured": false,
+    "placeholder": false,
+    "detail": {},
+    "coverPosition": "center 55%"
+  },
+  {
+    "id": "illustration-colorful-parade",
+    "slug": "illustration-colorful-parade",
+    "title": "缤纷巡游",
+    "category": "concept",
+    "subcategory": "插画设计",
+    "description": "用饱和蓝色与彩虹色组织多个圆润角色，让涌动的线条串起热闹的画面。",
+    "cover": "images/illustrations-latest/illustration-colorful-parade.webp",
+    "gallery": [
+      {
+        "src": "images/illustrations-latest/illustration-colorful-parade.webp",
+        "alt": "缤纷巡游"
+      }
+    ],
+    "video": "",
+    "tags": [
+      "插画设计"
+    ],
+    "year": null,
+    "duration": null,
+    "featured": false,
+    "placeholder": false,
+    "detail": {}
+  },
+  {
+    "id": "illustration-fiery-current",
+    "slug": "illustration-fiery-current",
+    "title": "焰色奔流",
+    "category": "concept",
+    "subcategory": "插画设计",
+    "description": "用橙红、金黄与青绿的曲线表现翻涌的动势，密集细节沿画面斜向展开。",
+    "cover": "images/illustrations-latest/illustration-fiery-current.webp",
+    "gallery": [
+      {
+        "src": "images/illustrations-latest/illustration-fiery-current.webp",
+        "alt": "焰色奔流"
+      }
+    ],
+    "video": "",
+    "tags": [
+      "插画设计"
+    ],
+    "year": null,
+    "duration": null,
+    "featured": false,
+    "placeholder": false,
+    "detail": {}
+  },
+  {
+    "id": "illustration-dream-window",
+    "slug": "illustration-dream-window",
+    "title": "幻彩之窗",
+    "category": "concept",
+    "subcategory": "插画设计",
+    "description": "以蓝紫色围绕中央人像布置奇想角色和装饰图形，营造梦境舞台般的层次。",
+    "cover": "images/illustrations-latest/illustration-dream-window.webp",
+    "gallery": [
+      {
+        "src": "images/illustrations-latest/illustration-dream-window.webp",
+        "alt": "幻彩之窗"
+      }
+    ],
+    "video": "",
+    "tags": [
+      "插画设计"
+    ],
+    "year": null,
+    "duration": null,
+    "featured": false,
+    "placeholder": false,
+    "detail": {}
+  },
+  {
+    "id": "illustration-green-connection",
+    "slug": "illustration-green-connection",
+    "title": "绿色连接",
+    "category": "concept",
+    "subcategory": "插画设计",
+    "description": "用浅绿植物形态和人物侧脸组成主画面，让重复字形穿插在有机轮廓之间。",
+    "cover": "images/illustrations-latest/illustration-green-connection.webp",
+    "gallery": [
+      {
+        "src": "images/illustrations-latest/illustration-green-connection.webp",
+        "alt": "绿色连接"
+      }
+    ],
+    "video": "",
+    "tags": [
+      "插画设计"
+    ],
+    "year": null,
+    "duration": null,
+    "featured": false,
+    "placeholder": false,
+    "detail": {},
+    "coverPosition": "center 42%"
+  },
+  {
+    "id": "typeface-lao-chen-ji",
+    "slug": "typeface-lao-chen-ji",
+    "title": "老陈记",
     "category": "concept",
     "subcategory": "字体设计",
-    "description": "以白色几何化字形配合深绿植物背景，通过竖向编排与笔画重构，呈现简洁、安静的自然气息。",
-    "cover": "images/typography/nature-zero.jpg",
+    "description": "以厚重的黑色笔画和不规则边缘模拟手写招牌，紧凑的字形保留了笔触的力度。",
+    "cover": "images/typefaces-latest/typeface-lao-chen-ji.webp",
     "gallery": [
       {
-        "src": "images/typography/nature-zero.jpg",
-        "alt": "自然归零 · 字体设计完整展示"
+        "src": "images/typefaces-latest/typeface-lao-chen-ji.webp",
+        "alt": "老陈记"
       }
     ],
     "video": "",
     "tags": [
-      "字体设计",
-      "创意字形"
+      "字体设计"
     ],
     "year": null,
     "duration": null,
     "featured": false,
     "placeholder": false,
-    "detail": {
-      "concept": "以白色几何化字形配合深绿植物背景，通过竖向编排与笔画重构，呈现简洁、安静的自然气息。"
-    }
+    "detail": {},
+    "coverFit": "contain"
   },
   {
-    "id": "type-rain-imagination",
-    "slug": "type-rain-imagination",
-    "title": "想像の雨",
+    "id": "typeface-chrome-lettering",
+    "slug": "typeface-chrome-lettering",
+    "title": "银色立体字",
     "category": "concept",
     "subcategory": "字体设计",
-    "description": "以黑色字形与青绿色流线穿插组合，将水滴、曲线与文字连接，突出雨意与轻盈的节奏。",
-    "cover": "images/typography/rain-imagination.jpg",
+    "description": "用银白高光、红色点缀和黑底强调字形的立体感，尖锐的笔画增加了冲击力。",
+    "cover": "images/typefaces-latest/typeface-chrome-lettering.webp",
     "gallery": [
       {
-        "src": "images/typography/rain-imagination.jpg",
-        "alt": "想像の雨 · 字体设计完整展示"
+        "src": "images/typefaces-latest/typeface-chrome-lettering.webp",
+        "alt": "银色立体字"
       }
     ],
     "video": "",
     "tags": [
-      "字体设计",
-      "创意字形"
+      "字体设计"
     ],
     "year": null,
     "duration": null,
     "featured": false,
     "placeholder": false,
-    "detail": {
-      "concept": "以黑色字形与青绿色流线穿插组合，将水滴、曲线与文字连接，突出雨意与轻盈的节奏。"
-    }
+    "detail": {},
+    "coverFit": "contain"
   },
   {
-    "id": "type-passion-forward",
-    "slug": "type-passion-forward",
-    "title": "永热爱 · 敢向前",
-    "category": "concept",
-    "subcategory": "字体设计",
-    "description": "采用倾斜粗体、锐角切割和紧凑构图，以紫色与荧光绿形成对比，强化向前的动势与热情。",
-    "cover": "images/typography/passion-forward.jpg",
-    "gallery": [
-      {
-        "src": "images/typography/passion-forward.jpg",
-        "alt": "永热爱 · 敢向前 · 字体设计完整展示"
-      }
-    ],
-    "video": "",
-    "tags": [
-      "字体设计",
-      "创意字形"
-    ],
-    "year": null,
-    "duration": null,
-    "featured": false,
-    "placeholder": false,
-    "detail": {
-      "concept": "采用倾斜粗体、锐角切割和紧凑构图，以紫色与荧光绿形成对比，强化向前的动势与热情。"
-    }
-  },
-  {
-    "id": "type-oriental-tavern",
-    "slug": "type-oriental-tavern",
+    "id": "typeface-dong-fang-jiu-chang",
+    "slug": "typeface-dong-fang-jiu-chang",
     "title": "东方酒场",
     "category": "concept",
     "subcategory": "字体设计",
-    "description": "以厚重的黑色笔触和不规则轮廓塑造字形，结合留白与朱红印章，呈现鲜明的手写气质。",
-    "cover": "images/typography/oriental-tavern.jpg",
+    "description": "用粗细变化明显的黑色笔画组织字形，辅以一枚红印，呈现手写店招的质感。",
+    "cover": "images/typefaces-latest/typeface-dong-fang-jiu-chang.webp",
     "gallery": [
       {
-        "src": "images/typography/oriental-tavern.jpg",
-        "alt": "东方酒场 · 字体设计完整展示"
+        "src": "images/typefaces-latest/typeface-dong-fang-jiu-chang.webp",
+        "alt": "东方酒场"
       }
     ],
     "video": "",
     "tags": [
-      "字体设计",
-      "创意字形"
+      "字体设计"
     ],
     "year": null,
     "duration": null,
     "featured": false,
     "placeholder": false,
-    "detail": {
-      "concept": "以厚重的黑色笔触和不规则轮廓塑造字形，结合留白与朱红印章，呈现鲜明的手写气质。"
-    }
+    "detail": {},
+    "coverFit": "contain"
   },
   {
-    "id": "type-whale-fall",
-    "slug": "type-whale-fall",
+    "id": "typeface-never-give-up",
+    "slug": "typeface-never-give-up",
+    "title": "永热爱，敢向前",
+    "category": "concept",
+    "subcategory": "字体设计",
+    "description": "把紫色斜体大字与荧光绿弧线组合，用倾斜和层叠表现向前的动势。",
+    "cover": "images/typefaces-latest/typeface-never-give-up.webp",
+    "gallery": [
+      {
+        "src": "images/typefaces-latest/typeface-never-give-up.webp",
+        "alt": "永热爱，敢向前"
+      }
+    ],
+    "video": "",
+    "tags": [
+      "字体设计"
+    ],
+    "year": null,
+    "duration": null,
+    "featured": false,
+    "placeholder": false,
+    "detail": {},
+    "coverFit": "contain"
+  },
+  {
+    "id": "typeface-whale-fall",
+    "slug": "typeface-whale-fall",
     "title": "鲸落",
     "category": "concept",
     "subcategory": "字体设计",
-    "description": "在黑底白字的竖向构图中融合弧线与尖角，通过笔画变形和疏密对比，营造沉静而有力量的表达。",
-    "cover": "images/typography/whale-fall.jpg",
+    "description": "以黑底白字和纵向构图突出笔画，字形中舒展的曲线呼应鲸的意象。",
+    "cover": "images/typefaces-latest/typeface-whale-fall.webp",
     "gallery": [
       {
-        "src": "images/typography/whale-fall.jpg",
-        "alt": "鲸落 · 字体设计完整展示"
+        "src": "images/typefaces-latest/typeface-whale-fall.webp",
+        "alt": "鲸落"
       }
     ],
     "video": "",
     "tags": [
-      "字体设计",
-      "创意字形"
+      "字体设计"
     ],
     "year": null,
     "duration": null,
     "featured": false,
     "placeholder": false,
-    "detail": {
-      "concept": "在黑底白字的竖向构图中融合弧线与尖角，通过笔画变形和疏密对比，营造沉静而有力量的表达。"
-    }
+    "detail": {},
+    "coverFit": "contain"
   },
   {
-    "id": "type-old-chen",
-    "slug": "type-old-chen",
-    "title": "老陳記",
+    "id": "typeface-nature-lettering",
+    "slug": "typeface-nature-lettering",
+    "title": "自然主题字形",
     "category": "concept",
     "subcategory": "字体设计",
-    "description": "以粗犷的黑色笔触与自然飞白构成字形，保留手写肌理，呈现朴实、醒目的招牌感。",
-    "cover": "images/typography/old-chen.jpg",
+    "description": "把白色几何字形竖排在深色植被纹理上，用直角和留白形成清晰的辨识度。",
+    "hideDetailCover": true,
+    "cover": "images/typefaces-latest/nature-lettering-card.webp",
     "gallery": [
       {
-        "src": "images/typography/old-chen.jpg",
-        "alt": "老陳記 · 字体设计完整展示"
+        "src": "images/typefaces-latest/typeface-nature-lettering.webp",
+        "alt": "自然主题字形"
       }
     ],
     "video": "",
     "tags": [
-      "字体设计",
-      "创意字形"
+      "字体设计"
     ],
     "year": null,
     "duration": null,
     "featured": false,
     "placeholder": false,
-    "detail": {
-      "concept": "以粗犷的黑色笔触与自然飞白构成字形，保留手写肌理，呈现朴实、醒目的招牌感。"
-    }
+    "detail": {},
+    "coverFit": "contain"
   },
   {
-    "id": "type-daybreak",
-    "slug": "type-daybreak",
-    "title": "破晓",
+    "id": "typeface-imagined-rain",
+    "slug": "typeface-imagined-rain",
+    "title": "想像の雨",
     "category": "concept",
     "subcategory": "字体设计",
-    "description": "以锋利的笔势、颗粒肌理与多色叠影塑造字形，在黑色背景上强调突破感与视觉张力。",
-    "cover": "images/typography/daybreak.jpg",
+    "description": "用纤细的竖排字形和青红色错位轮廓表现雨丝般的轻盈感。",
+    "cover": "images/typefaces-latest/typeface-imagined-rain.webp",
     "gallery": [
       {
-        "src": "images/typography/daybreak.jpg",
-        "alt": "破晓 · 字体设计完整展示"
+        "src": "images/typefaces-latest/typeface-imagined-rain.webp",
+        "alt": "想像の雨"
       }
     ],
     "video": "",
     "tags": [
-      "字体设计",
-      "创意字形"
+      "字体设计"
     ],
     "year": null,
     "duration": null,
     "featured": false,
     "placeholder": false,
-    "detail": {
-      "concept": "以锋利的笔势、颗粒肌理与多色叠影塑造字形，在黑色背景上强调突破感与视觉张力。"
-    }
+    "detail": {},
+    "coverFit": "contain"
+  },
+  {
+    "id": "typeface-second-half",
+    "slug": "typeface-second-half",
+    "title": "下半场",
+    "category": "concept",
+    "subcategory": "字体设计",
+    "description": "以黑白反差、倾斜的大字和手写英文组织版面，表现比赛进入下半场的紧张感。",
+    "cover": "images/typefaces-latest/typeface-second-half.webp",
+    "gallery": [
+      {
+        "src": "images/typefaces-latest/typeface-second-half.webp",
+        "alt": "下半场"
+      }
+    ],
+    "video": "",
+    "tags": [
+      "字体设计"
+    ],
+    "year": null,
+    "duration": null,
+    "featured": false,
+    "placeholder": false,
+    "detail": {},
+    "coverFit": "contain"
   },
   {
     "id": "ui-real-companions",
@@ -821,12 +1243,12 @@
     "title": "真实搭子 · 活动社交界面",
     "category": "concept",
     "subcategory": "UI界面设计",
-    "description": "采用青绿色与浅色卡片组织热门活动、群聊和活动列表，通过模块化布局与醒目的发布入口建立信息层级。",
-    "cover": "images/ui/real-companions.png",
+    "description": "以青色和圆角卡片划分热门活动、群聊与活动列表，顶部搜索和分类筛选帮助用户找到感兴趣的活动。",
+    "cover": "images/ui-latest/real-partner/home.webp",
     "gallery": [
       {
-        "src": "images/ui/real-companions.png",
-        "alt": "真实搭子 · 活动社交界面 · 完整界面"
+        "src": "images/ui-latest/real-partner/home.webp",
+        "alt": "真实搭子 · 活动社交界面 · 活动首页"
       }
     ],
     "video": "",
@@ -839,10 +1261,8 @@
     "duration": null,
     "featured": false,
     "placeholder": false,
-    "detail": {
-      "concept": "采用青绿色与浅色卡片组织热门活动、群聊和活动列表，通过模块化布局与醒目的发布入口建立信息层级。",
-      "outcome": "本作品展示静态UI视觉设计，图片中的按钮、数据与功能为设计稿内容。"
-    }
+    "detail": {},
+    "coverFit": "contain"
   },
   {
     "id": "ui-toy-store",
@@ -850,12 +1270,12 @@
     "title": "潮玩商城 · 推荐界面",
     "category": "concept",
     "subcategory": "UI界面设计",
-    "description": "以珊瑚红榜单卡片、潮玩角色与产品大图突出商品展示，结合新品预告和底部导航形成电商页面结构。",
-    "cover": "images/ui/toy-store.png",
+    "description": "用珊瑚红区分星品榜单和新品预告，以横向角色入口、大幅商品图和价格标签引导浏览。",
+    "cover": "images/ui-latest/pop-toy-shop/recommendations.webp",
     "gallery": [
       {
-        "src": "images/ui/toy-store.png",
-        "alt": "潮玩商城 · 推荐界面 · 完整界面"
+        "src": "images/ui-latest/pop-toy-shop/recommendations.webp",
+        "alt": "潮玩商城 · 推荐界面 · 推荐页"
       }
     ],
     "video": "",
@@ -868,10 +1288,8 @@
     "duration": null,
     "featured": false,
     "placeholder": false,
-    "detail": {
-      "concept": "以珊瑚红榜单卡片、潮玩角色与产品大图突出商品展示，结合新品预告和底部导航形成电商页面结构。",
-      "outcome": "本作品展示静态UI视觉设计，图片中的按钮、数据与功能为设计稿内容。"
-    }
+    "detail": {},
+    "coverFit": "contain"
   },
   {
     "id": "ui-mood-planet",
@@ -879,12 +1297,12 @@
     "title": "小憩星球 · 冥想界面",
     "category": "concept",
     "subcategory": "UI界面设计",
-    "description": "以浅蓝渐变、立体星球角色与柔和卡片营造轻松氛围，分层呈现冥想入口、减压工具和每日清单。",
-    "cover": "images/ui/mood-planet.png",
+    "description": "用浅蓝渐变、星球角色和圆润图标营造放松氛围，将助眠、减压工具和每日冥想清单分区呈现。",
+    "cover": "images/ui-latest/mood-planet/home.webp",
     "gallery": [
       {
-        "src": "images/ui/mood-planet.png",
-        "alt": "小憩星球 · 冥想界面 · 完整界面"
+        "src": "images/ui-latest/mood-planet/home.webp",
+        "alt": "小憩星球 · 冥想界面 · 冥想首页"
       }
     ],
     "video": "",
@@ -897,10 +1315,8 @@
     "duration": null,
     "featured": false,
     "placeholder": false,
-    "detail": {
-      "concept": "以浅蓝渐变、立体星球角色与柔和卡片营造轻松氛围，分层呈现冥想入口、减压工具和每日清单。",
-      "outcome": "本作品展示静态UI视觉设计，图片中的按钮、数据与功能为设计稿内容。"
-    }
+    "detail": {},
+    "coverFit": "contain"
   },
   {
     "id": "ui-milo",
@@ -908,19 +1324,19 @@
     "title": "milo · 社交应用界面系列",
     "category": "concept",
     "subcategory": "UI界面设计",
-    "description": "一套包含欢迎页、发现页与附近地图的社交应用视觉方案，以冰蓝色、圆角卡片和人物影像统一视觉语言。",
-    "cover": "images/ui/milo-welcome.png",
+    "description": "欢迎页用大幅人像和醒目按钮建立第一印象，发现页以人物卡片和兴趣标签组织推荐，附近地图用头像标记和底部卡片展示附近的人。",
+    "cover": "images/ui-latest/milo-social/welcome.webp",
     "gallery": [
       {
-        "src": "images/ui/milo-welcome.png",
+        "src": "images/ui-latest/milo-social/welcome.webp",
         "alt": "milo · 社交应用界面系列 · 欢迎页"
       },
       {
-        "src": "images/ui/milo-discover.png",
+        "src": "images/ui-latest/milo-social/discover.webp",
         "alt": "milo · 社交应用界面系列 · 发现页"
       },
       {
-        "src": "images/ui/milo-nearby.png",
+        "src": "images/ui-latest/milo-social/nearby.webp",
         "alt": "milo · 社交应用界面系列 · 附近地图"
       }
     ],
@@ -934,209 +1350,7 @@
     "duration": null,
     "featured": false,
     "placeholder": false,
-    "detail": {
-      "concept": "一套包含欢迎页、发现页与附近地图的社交应用视觉方案，以冰蓝色、圆角卡片和人物影像统一视觉语言。",
-      "outcome": "欢迎页以品牌与人物影像建立第一印象；发现页突出用户卡片与兴趣标签；附近地图以位置标记和用户摘要展示信息。以上为静态界面设计展示。"
-    }
-  },
-  {
-    "id": "cincin-complete",
-    "slug": "cincin-complete",
-    "title": "CinCin · 品牌全案",
-    "category": "brand",
-    "subcategory": "品牌全案",
-    "description": "围绕“原来生活很新鲜”的餐饮品牌主题，以手写字标、持玫瑰的狐狸形象和绿色视觉串联品牌理念、主题插画、宣传海报与日常应用，呈现自在而精致的品牌体验。",
-    "cover": "images/cincin/logo.webp",
-    "gallery": [
-      {
-        "src": "images/cincin/concept.webp",
-        "alt": "CinCin · 标志创意与品牌理念"
-      },
-      {
-        "src": "images/cincin/logo.webp",
-        "alt": "CinCin · 品牌标志"
-      },
-      {
-        "src": "images/cincin/color.webp",
-        "alt": "CinCin · 品牌绿色与视觉情绪"
-      },
-      {
-        "src": "images/cincin/illustration-music.webp",
-        "alt": "CinCin · 音乐与相聚主题插画"
-      },
-      {
-        "src": "images/cincin/illustration-reading.webp",
-        "alt": "CinCin · 阅读与陪伴主题插画"
-      },
-      {
-        "src": "images/cincin/posters.webp",
-        "alt": "CinCin · 品牌宣传与活动海报"
-      },
-      {
-        "src": "images/cincin/stationery.webp",
-        "alt": "CinCin · 信封与信纸应用"
-      },
-      {
-        "src": "images/cincin/cards-coasters.webp",
-        "alt": "CinCin · 名片与木质杯垫"
-      },
-      {
-        "src": "images/cincin/tableware.webp",
-        "alt": "CinCin · 餐具与咖啡杯场景"
-      },
-      {
-        "src": "images/cincin/dining.webp",
-        "alt": "CinCin · 餐饮场景与纸杯垫"
-      }
-    ],
-    "video": "",
-    "tags": [
-      "CinCin",
-      "餐饮品牌",
-      "品牌全案"
-    ],
-    "year": null,
-    "duration": null,
-    "featured": true,
-    "placeholder": false,
-    "detail": {
-      "concept": "围绕“原来生活很新鲜”的餐饮品牌主题，以手写字标、持玫瑰的狐狸形象和绿色视觉串联品牌理念、主题插画、宣传海报与日常应用，呈现自在而精致的品牌体验。"
-    }
-  },
-  {
-    "id": "cincin-identity",
-    "slug": "cincin-identity",
-    "title": "CinCin · 标志与色彩",
-    "category": "brand",
-    "subcategory": "标志与色彩",
-    "description": "以持玫瑰的狐狸形象结合自由手写字标，表达绅士气质与浪漫生活态度；通过绿色主题建立新鲜、活力与自然的视觉联想。",
-    "cover": "images/cincin/concept.webp",
-    "gallery": [
-      {
-        "src": "images/cincin/concept.webp",
-        "alt": "CinCin · 标志创意与品牌理念"
-      },
-      {
-        "src": "images/cincin/logo.webp",
-        "alt": "CinCin · 品牌标志"
-      },
-      {
-        "src": "images/cincin/color.webp",
-        "alt": "CinCin · 品牌绿色与视觉情绪"
-      }
-    ],
-    "video": "",
-    "tags": [
-      "CinCin",
-      "餐饮品牌",
-      "标志与色彩"
-    ],
-    "year": null,
-    "duration": null,
-    "featured": true,
-    "placeholder": false,
-    "detail": {
-      "concept": "以持玫瑰的狐狸形象结合自由手写字标，表达绅士气质与浪漫生活态度；通过绿色主题建立新鲜、活力与自然的视觉联想。"
-    }
-  },
-  {
-    "id": "cincin-illustrations",
-    "slug": "cincin-illustrations",
-    "title": "CinCin · 品牌插画",
-    "category": "brand",
-    "subcategory": "品牌插画",
-    "description": "围绕音乐相聚、阅读交流等生活场景，延展狐狸与动物伙伴的叙事插画，以简洁色块和轻松姿态传递陪伴、浪漫与生活新鲜感。",
-    "cover": "images/cincin/illustration-music.webp",
-    "gallery": [
-      {
-        "src": "images/cincin/illustration-music.webp",
-        "alt": "CinCin · 音乐与相聚主题插画"
-      },
-      {
-        "src": "images/cincin/illustration-reading.webp",
-        "alt": "CinCin · 阅读与陪伴主题插画"
-      }
-    ],
-    "video": "",
-    "tags": [
-      "CinCin",
-      "餐饮品牌",
-      "品牌插画"
-    ],
-    "year": null,
-    "duration": null,
-    "featured": true,
-    "placeholder": false,
-    "detail": {
-      "concept": "围绕音乐相聚、阅读交流等生活场景，延展狐狸与动物伙伴的叙事插画，以简洁色块和轻松姿态传递陪伴、浪漫与生活新鲜感。"
-    }
-  },
-  {
-    "id": "cincin-promotion",
-    "slug": "cincin-promotion",
-    "title": "CinCin · 品牌宣传海报",
-    "category": "brand",
-    "subcategory": "品牌宣传海报",
-    "description": "将狐狸形象、品牌绿色与醒目字体融入门店宣传和相聚活动海报，通过不同信息层级兼顾品牌识别与活动传播。",
-    "cover": "images/cincin/posters.webp",
-    "gallery": [
-      {
-        "src": "images/cincin/posters.webp",
-        "alt": "CinCin · 品牌宣传与活动海报"
-      }
-    ],
-    "video": "",
-    "tags": [
-      "CinCin",
-      "餐饮品牌",
-      "品牌宣传海报"
-    ],
-    "year": null,
-    "duration": null,
-    "featured": true,
-    "placeholder": false,
-    "detail": {
-      "concept": "将狐狸形象、品牌绿色与醒目字体融入门店宣传和相聚活动海报，通过不同信息层级兼顾品牌识别与活动传播。"
-    }
-  },
-  {
-    "id": "cincin-applications",
-    "slug": "cincin-applications",
-    "title": "CinCin · 品牌应用",
-    "category": "brand",
-    "subcategory": "品牌应用",
-    "description": "将品牌标志、手写字标与主题图形延展至信纸信封、名片、杯垫及餐饮场景，借助纸张、木质与器物材质呈现统一而有温度的品牌体验。",
-    "cover": "images/cincin/stationery.webp",
-    "gallery": [
-      {
-        "src": "images/cincin/stationery.webp",
-        "alt": "CinCin · 信封与信纸应用"
-      },
-      {
-        "src": "images/cincin/cards-coasters.webp",
-        "alt": "CinCin · 名片与木质杯垫"
-      },
-      {
-        "src": "images/cincin/tableware.webp",
-        "alt": "CinCin · 餐具与咖啡杯场景"
-      },
-      {
-        "src": "images/cincin/dining.webp",
-        "alt": "CinCin · 餐饮场景与纸杯垫"
-      }
-    ],
-    "video": "",
-    "tags": [
-      "CinCin",
-      "餐饮品牌",
-      "品牌应用"
-    ],
-    "year": null,
-    "duration": null,
-    "featured": true,
-    "placeholder": false,
-    "detail": {
-      "concept": "将品牌标志、手写字标与主题图形延展至信纸信封、名片、杯垫及餐饮场景，借助纸张、木质与器物材质呈现统一而有温度的品牌体验。"
-    }
+    "detail": {},
+    "coverFit": "contain"
   }
 ]

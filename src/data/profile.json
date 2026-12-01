@@ -2,14 +2,14 @@
   "name": "刘凯凯",
   "role": "综合型AIGC内容创作者",
   "roleEn": "AIGC CONTENT CREATOR",
-  "photo": "images/profile/liu-kaikai.jpg",
+  "photo": "images/profile/black-suit-portrait.webp",
   "intro": "视觉传达设计专业本科背景，自2024年开始学习并实践AIGC。结合传统视觉设计方法与AI工具，开展商业视觉、AI视频及短剧内容创作，熟悉人物、场景、道具资产制作、画面优化与视觉一致性控制。",
   "evaluation": "具备构图、色彩与商业视觉表达基础，拥有从AI辅助设计到AI视频、短剧制作的实践经历。熟悉提示词编写、画面筛选、局部重绘、素材整理与交付，注重学习、执行与团队协作。",
   "city": "青岛，接受异地工作",
   "email": "2080946948@qq.com",
   "phone": "15863703570",
-  "wechat": "",
-  "resume": "resume/liu-kaikai-resume.pdf",
+  "wechat": "images/contact/wechat-qr.webp",
+  "resume": "docs/liu-kaikai-work-experience-resume.pdf",
   "skills": [
     "AI图像与视频生成",
     "人物 / 场景 / 道具资产",
@@ -33,28 +33,22 @@
   ],
   "timeline": [
     {
-      "date": "2024",
-      "title": "开始学习AIGC相关技术",
-      "text": "探索AI辅助视觉设计与数字内容创作。",
-      "type": "学习经历"
-    },
-    {
       "date": "2025.09—2026.02",
       "title": "北京点光文化传媒有限公司",
       "text": "主要从事视觉设计相关工作，并使用AI辅助设计。",
-      "type": "实习经历"
+      "type": "工作经历"
     },
     {
       "date": "2026.02—2026.03",
       "title": "转向AI影像制作",
       "text": "逐渐转向以AI生成视频为主要工作方向。",
-      "type": "实习经历"
+      "type": "工作经历"
     },
     {
-      "date": "2026.03—至今（预计2026.12结束）",
+      "date": "2026.3—2026.12",
       "title": "AI短剧内容创作与制作",
       "text": "围绕短剧剧本与分镜，拆解人物、场景、道具及镜头需求，制作角色形象、服装、多角度人物资产和场景空间参考；生成剧情镜头，优化视觉一致性并跟进迭代交付。参与《我的发小不好惹》《人前尽孝人后算计》。",
-      "type": "实习经历"
+      "type": "工作经历"
     },
     {
       "date": "2026.06 毕业",
